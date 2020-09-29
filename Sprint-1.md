@@ -20,8 +20,9 @@
 |-----------------|---|
 | **Issue**           |   |   
 | **Pull Request**    |   |   
-| **o que foi feito** |   |   
-| **Problemas**       |   |   
+| **O que foi feito** |   |   
+| **Problemas**       |   |  
+| **Solução**         |   |   
 
 ## Henrique e Letícia 
 
@@ -29,8 +30,9 @@
 |-----------------|---|
 | **Issue**           |   |   
 | **Pull Request**    |   |   
-| **o que foi feito** |   |   
+| **O que foi feito** |   |   
 | **Problemas**       |   |  
+| **Solução**         |   | 
 
 ## Henrique e Sara  
 
@@ -38,8 +40,9 @@
 |-----------------|---|
 | **Issue**           |   |   
 | **Pull Request**    |   |   
-| **o que foi feito** |   |   
+| **O que foi feito** |   |   
 | **Problemas**       |   |  
+| **Solução**         |   |   
 
 ## Alexandre e Rômulo
 
@@ -47,8 +50,9 @@
 |-----------------|---|
 | **Issue**           |   |   
 | **Pull Request**    |   |   
-| **o que foi feito** |   |   
+| **O que foi feito** |   |   
 | **Problemas**       |   |  
+| **Solução**         |   |   
 
 ## Alexandre e Martha
 
@@ -56,5 +60,6 @@
 |-----------------|---|
 | **Issue**           |   |   
 | **Pull Request**    |   |   
-| **o que foi feito** |   |   
+| **O que foi feito** |   |   
 | **Problemas**       |   |  
+| **Solução**         |   |  
