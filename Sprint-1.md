@@ -30,9 +30,9 @@
 |-----------------|---|
 | **Issue**           | [#3998](https://github.com/RasaHQ/rasa/issues/3998) |   
 | **Pull Request**    | [#6793](https://github.com/RasaHQ/rasa/pull/6793) |   
-| **O que foi feito** |   |   
+| **O que foi feito** | Resolvemos a issue e abrimos o PR. O reviewer sugeriu algumas mudanças, que foram implementadas logo em seguida. Até a data de escrita desse documento, o PR ainda não tinha sido revisado de novo. |   
 | **Problemas**       | Dificuldade para encontrar onde a solução deveria ser implementada. |  
-| **Solução**         |   | 
+| **Solução**         | Intensa busca pelos arquivos necessários (arquivo onde seria implementada a solução / arquivos com as constantes e dependências necessárias). | 
 
 ## Henrique e Sara  
 
