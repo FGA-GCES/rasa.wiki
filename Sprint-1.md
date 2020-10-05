@@ -28,8 +28,8 @@
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           |   |   
-| **Pull Request**    |   |   
+| **Issue**           | [#3998](https://github.com/RasaHQ/rasa/issues/3998) |   
+| **Pull Request**    | [#6793](https://github.com/RasaHQ/rasa/pull/6793) |   
 | **O que foi feito** |   |   
 | **Problemas**       |   |  
 | **Solução**         |   | 
@@ -38,8 +38,8 @@
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           |   |   
-| **Pull Request**    |   |   
+| **Issue**           | [#4341](https://github.com/RasaHQ/rasa/issues/4341) |   
+| **Pull Request**    | [#6826](https://github.com/RasaHQ/rasa/pull/6826) |   
 | **O que foi feito** |   |   
 | **Problemas**       |   |  
 | **Solução**         |   |   
