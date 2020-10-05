@@ -48,11 +48,11 @@
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           |   |   
-| **Pull Request**    |   |   
-| **O que foi feito** |   |   
-| **Problemas**       |   |  
-| **Solução**         |   |   
+| **Issue**           | [#6603 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/issues/6603) |   
+| **Pull Request**    | [#6879 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/pull/6879) <br> [#6914 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/pull/6914) |   
+| **O que foi feito** | Resolvemos a issue e abrimos o PR. Foram solicitadas mudanças e criação de testes para funcionalidade implementada. Quando realizamos as mudanças o reviewer responsável pelo PR comentou que eles gostariam de usar as alterações na próxima release. Sendo assim, ele criou uma branch nova no rasa, deu pull da branch da nossa organização e ele mesmo implementou os testes, que estavam faltando.  |   
+| **Problemas**       | O módulo trabalhado na issue utiliza código de diversos outros módulos, o que foi uma dificuldade no início da sprint. Além disso, pelo mesmo motivo, tivemos problemas com imports cíclicos, tanto no build quanto no linter do CI. |  
+| **Solução**         | No decorrer da sprint, nos familiarizamos com o código, entendendo como de fato os módulos se comunicavam. |   
 
 ## Alexandre e Martha
 
