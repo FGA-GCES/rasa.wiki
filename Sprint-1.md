@@ -31,7 +31,7 @@
 | **Issue**           | [#3998](https://github.com/RasaHQ/rasa/issues/3998) |   
 | **Pull Request**    | [#6793](https://github.com/RasaHQ/rasa/pull/6793) |   
 | **O que foi feito** |   |   
-| **Problemas**       |   |  
+| **Problemas**       | Dificuldade para encontrar onde a solução deveria ser implementada. |  
 | **Solução**         |   | 
 
 ## Henrique e Sara  
