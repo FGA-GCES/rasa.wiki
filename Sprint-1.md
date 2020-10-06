@@ -58,8 +58,8 @@
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           |   |   
-| **Pull Request**    |   |   
-| **O que foi feito** |   |   
-| **Problemas**       |   |  
-| **Solução**         |   |  
+| **Issue**           | [ #6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) |   
+| **Pull Request**    |  Não realizado |   
+| **O que foi feito** | Foram realizadas das reuniões de parareamento. Na primeira reunião foi feito um estudo do funcionamento do log e onde ele é gerado e na segunda reunião foram discutidas possiveis soluções para a issue. Entretanto não foram implementadas nenhuma solução |   
+| **Problemas**       | Nosso primeiro obstacúlo foi o dificuldade de entender o logging ja existente e qual seria a solução mais interessante já que é uma issue de solução aberta (Ele é confuso e a issue busca torná -lo mais facil de entender e debugar por ele). Outro problema enfrentado foi problemas com a maquina da estudante Martha Dantas, que ficou por 3 dias da semana sem computador. Dando a esse imprevisto o estudante Alexandre optou por ater-se a outra issue prevista para ele e outro membro da equipe. |  
+| **Solução**         | Os problemas com equipamentos foram solucionados e foi feito um rascunho para a solução da issue que pode ser encontrado [aqui](https://docs.google.com/document/d/1miElAE7tRqnXu2sh_yKL3u4yBtJCpYOU9M-neSyLSOI/edit?usp=sharing)  |  
