@@ -20,9 +20,9 @@
 |-----------------|---|
 | **Issue**           | [#6571 - Add model name to the logs in CLI](https://github.com/RasaHQ/rasa/issues/6571)  |   
 | **Pull Request**    | [#6840 - Add model relative path to CLI commands logs](https://github.com/RasaHQ/rasa/pull/6840)  |   
-| **O que foi feito** | O PR foi revisado e aceito, porém ainda não aconteceu o merge. Adicionamos uma função para obtermos o caminho relativo da model utilizada e printamos nos logs dos comandos necessários |   
-| **Problemas**       | Tivemos problemas para enteder qual problema a issue resolveria  |  
-| **Solução**         | Entramos em contato com a maintainer que havia proposto as melhorias |   
+| **O que foi feito** | O PR foi revisado e aceito, porém ainda não aconteceu o merge. Adicionamos uma função para obtermos o caminho relativo da model utilizada e printamos nos logs dos comandos necessários. |   
+| **Problemas**       | Tivemos problemas para enteder qual problema a issue resolveria.  |  
+| **Solução**         | Entramos em contato com a maintainer que havia proposto as melhorias. |   
 
 ## Henrique e Letícia 
 
