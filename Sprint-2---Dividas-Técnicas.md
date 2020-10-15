@@ -39,7 +39,7 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [ #6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) |   
-| **Pull Request**    | [Pré pull request](https://github.com/FGA-GCES/rasa/pull/5) |   
+| **Pull Request**    | [#7026](https://github.com/RasaHQ/rasa/pull/7026) |   
 | **O que foi feito** | Foi implementado a solução definida anteriormente pelos membros da dupla. Agora quando mostrado o modo debug o tracer dos estados possui suar ordem de ocorrência de forma objetiva e simples de ler. |   
 | **Problemas**       | Nenhum problema decorreu até o momento, vale lembrar que o pull request ainda será avaliado pelo meta coach para então ser submetido para o repositório do projeto RASA. |  
 | **Solução**         |Modelo da solução pode ser encontrado [aqui](https://docs.google.com/document/d/1miElAE7tRqnXu2sh_yKL3u4yBtJCpYOU9M-neSyLSOI/edit?usp=sharing)  |  
