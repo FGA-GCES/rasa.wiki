@@ -24,15 +24,15 @@
 | **Problemas**       | |  
 | **Solução**         | |   
 
-## Romulo e Sara  
+## Rômulo e Sara
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) |   
-| **Pull Request**    | []() |   
-| **O que foi feito** | |   
-| **Problemas**       | |  
-| **Solução**         | |   
+| **Pull Request**    | - |
+| **O que foi feito** | Devido ao grande número de alterações que a issue demanda, o mantenedor sugeriu que fossem feitos vários PRs para a issue. A dupla preferiu começar pelo módulo NLU, e já foram alterados alguns arquivos. |
+| **Problemas**       | Algumas das funcionalidades presentes no NLU não são testadas na execução inicial do rasa. Para que elas fossem utilizadas, deveria ser criada uma pipeline customizada passando por essas funcionalidades. |
+| **Solução**         | A forma que a dupla encontrou para contornar a situação foi testando as funcionalidades através dos testes unitários.|   
 
 ## Alexandre e Martha
 
