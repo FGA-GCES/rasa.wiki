@@ -29,7 +29,7 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#7009 - Module imported twice](https://github.com/RasaHQ/rasa/issues/7009)  |   
-| **Pull Request**    | [#7](https://github.com/FGA-GCES/rasa/pull/7)  
+| **Pull Request**    | [#7014](https://github.com/RasaHQ/rasa/pull/7014)  
 | **O que foi feito** | Haviam dois imports duplicados no meio do código, sendo que foi importado no início do arquivo, então foram removidos as importações desnecessárias.   
 | **Problemas**       | Não houveram problemas na realização dessa issue.  
 | **Solução**         | Remoção das linhas de importações duplicadas.
