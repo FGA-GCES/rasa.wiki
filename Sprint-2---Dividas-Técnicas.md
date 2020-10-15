@@ -20,7 +20,7 @@
 |-----------------|---|
 | **Issue**           | [#6759 - Mention the State of Telemetry during `rasa init`](https://github.com/RasaHQ/rasa/issues/6759)  |   
 | **Pull Request**    | [#7013](https://github.com/RasaHQ/rasa/pull/7013)  
-| **O que foi feito** | Foi criado um aviso sobre o estado habilitado ou desabilitada do Telemtria, informando os comandos para lidar ou desligar. A mensagem é mostrada quando roda o comando `rasa init`.   
+| **O que foi feito** | Foi criado um aviso sobre o estado habilitado ou desabilitada do Telemetria, informando os comandos para lidar ou desligar. A mensagem é mostrada quando roda o comando `rasa init`.   
 | **Problemas**       | Não houveram problemas na realização dessa issue. O PR foi criado no repositório da equipe mas também no repositório do projeto RASA, para garantir nossa resolução.  
 | **Solução**         | Foi feita uma verificação do estado da Telemetria, em que uma função para isso já existia no projeto RASA, mostrando uma mensagem indicando o a forma de ligar ou desligar a Telemetria conforme seu estado atual.   
 
