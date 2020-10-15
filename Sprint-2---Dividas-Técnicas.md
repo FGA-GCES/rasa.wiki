@@ -24,6 +24,16 @@
 | **Problemas**       | Não houveram problemas na realização dessa issue. O PR foi criado no repositório da equipe mas também no repositório do projeto RASA, para garantir nossa resolução.  
 | **Solução**         | Foi feita uma verificação do estado da Telemetria, em que uma função para isso já existia no projeto RASA, mostrando uma mensagem indicando o a forma de ligar ou desligar a Telemetria conforme seu estado atual.   
 
+## Henrique, Letícia e Lucas
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#7009 - Module imported twice](https://github.com/RasaHQ/rasa/issues/7009)  |   
+| **Pull Request**    | [#7](https://github.com/FGA-GCES/rasa/pull/7)  
+| **O que foi feito** | Haviam dois imports duplicados no meio do código, sendo que foi importado no início do arquivo, então foram removidos as importações desnecessárias.   
+| **Problemas**       | Não houveram problemas na realização dessa issue.  
+| **Solução**         | Remoção das linhas de importações duplicadas.
+
 ## Rômulo e Sara
 
 |  Atividade  |  Descrição |   
