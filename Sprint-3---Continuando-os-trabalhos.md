@@ -18,7 +18,7 @@
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           | [#6963 - Additions to information collected by telemetry](hhttps://github.com/RasaHQ/rasa/issues/6963)  |   
+| **Issue**           | [#6963 - Additions to information collected by telemetry](https://github.com/RasaHQ/rasa/issues/6963)  |   
 | **Pull Request**    | |
 | **O que foi feito** | |
 | **Problemas**       | |
