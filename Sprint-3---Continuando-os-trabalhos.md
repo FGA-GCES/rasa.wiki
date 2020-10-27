@@ -19,10 +19,10 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#6963 - Additions to information collected by telemetry](https://github.com/RasaHQ/rasa/issues/6963)  |   
-| **Pull Request**    | |
-| **O que foi feito** | |
-| **Problemas**       | |
-| **Solução**         | |
+| **Pull Request**    | - |
+| **O que foi feito** | A pessoa que escreveu a issue pediu para adicionar dois novos dados à telemetria. Ao mostrar interesse na issue, uma pessoa do Rasa disse que talvez fosse difícil uma pessoa de fora do Rasa resolver o problema. Eu disse que uma parte da solução estava feita e pedi para que ele me explicasse melhor a outra parte. Além disso, pedi para confirmar se a minha solução parcial estava certa. Até a data de escrita desse documento, não obtive resposta. |
+| **Problemas**       | Falta de comunição entre nós (Henrique e Membro do Rasa). |
+| **Solução**         | Auxiliar o grupo em outras issues. |
 ## Letícia e Lucas
 
 |  Atividade  |  Descrição |   
