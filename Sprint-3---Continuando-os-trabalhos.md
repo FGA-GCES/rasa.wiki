@@ -38,10 +38,10 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#7000 - Improve logging messages for file format recognition during training](https://github.com/RasaHQ/rasa/issues/7000)  |   
-| **Pull Request**    | |
+| **Pull Request**    | - |
 | **O que foi feito** | Entramos em contato com a criadora da issue para mais especificações, pois a descrição feita por ela, não estava muito claro sobre a solução requerida.|  
-| **Problemas**       | |
-| **Solução**         | |
+| **Problemas**       |Começamos a trabalhar na solução porém a criadora da issue nos respondeu indicando que um membro do rasa já havia sido solicitado para essa issue por estar voltada para a nova versão do RASA. |
+| **Solução**         |A issue já tem responsável, portanto não faremos parte dela. |
 
 
 ## Rômulo e Sara
