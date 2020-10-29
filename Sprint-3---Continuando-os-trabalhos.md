@@ -31,7 +31,7 @@
 | **Pull Request**    | - |
 | **O que foi feito** | Estudamos sobre vetorização de emojis em texto e componentes do tensorflow, analisar a possível solução no código do rasa, obtendo rastros dos conhecimentos que obtivemos nesse tempo. |  
 | **Problemas**       | A issue em questão está aberta há 2 anos e carrega grande relevância ao projeto, logo muita coisa foi mudada na arquitetura do rasa, e assim, algumas soluções e dicas propostas na issue ficaram em desuso. Precisamos entender as modificações e analisar os melhores caminhos para implementar uma solução que possa lidar com emojis nos dados de treinamentos do bot. |
-| **Solução**         | - |
+| **Solução**         | Em desenvolvimento |
 
 ## Letícia e Lucas
 
