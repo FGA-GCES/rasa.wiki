@@ -1,6 +1,6 @@
 # Data
 
-* **15/10/2020** a **27/10/2020**
+* **15/10/2020** a **29/10/2020**
 
 # Participantes
 
@@ -49,10 +49,10 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) |   
-| **Pull Request**    | |
-| **O que foi feito** | |
-| **Problemas**       | |
-| **Solução**         | |   
+| **Pull Request**    | [#7118](https://github.com/RasaHQ/rasa/pull/7118) |
+| **O que foi feito** | Foi substituído o uso da biblioteca os.path para a biblioteca pathlib no módulo de nlu. |
+| **Problemas**       | Algumas das funcionalidades presentes no NLU não são testadas na execução inicial do rasa. Para que elas fossem utilizadas, deveria ser criada uma pipeline customizada passando por essas funcionalidades. Além disso, a issue é grande e foi proposto pelo mantenedor do rasa que ela seja resolvida em mais de um Pull Request. |
+| **Solução**         | A forma que a dupla encontrou para contornar a situação foi testando as funcionalidades através dos testes unitários. Optamos por separar a resolução da issue por módulos para submter os Pull Requests separados. |   
 
 ## Alexandre e Martha
 
