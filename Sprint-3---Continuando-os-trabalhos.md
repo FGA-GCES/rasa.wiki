@@ -60,6 +60,6 @@
 |-----------------|---|
 | **Issue**           | [ #6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) |   
 | **Pull Request**    | [#7026](https://github.com/RasaHQ/rasa/pull/7026) |   
-| **O que foi feito** |  |   
-| **Problemas**       |  |  
-| **Solução**         |  |  
+| **O que foi feito** | Após review do pr foram feitas algumas mudanças do funcionamento do codigo incluido mudança de local do metodo e adição de novas informações a pedido do reviewer |   
+| **Problemas**       | Inicialmente tivemos dificuldade de entender onde estária as informações que foi pedido adicionar. E em segundo momento tivemos dificuldade em pensar nosso metodo com uma saída que variava com base nos dados fornecidos. |  
+| **Solução**         | Depois de algumas reunições entramos em consenso sobre enviar uma solução funcional mas não tão elegante. |  
