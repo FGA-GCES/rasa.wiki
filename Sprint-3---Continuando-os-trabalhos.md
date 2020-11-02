@@ -63,3 +63,4 @@
 | **O que foi feito** | Após review do pr foram feitas algumas mudanças do funcionamento do codigo incluido mudança de local do metodo e adição de novas informações a pedido do reviewer |   
 | **Problemas**       | Inicialmente tivemos dificuldade de entender onde estária as informações que foi pedido adicionar. E em segundo momento tivemos dificuldade em pensar nosso metodo com uma saída que variava com base nos dados fornecidos. |  
 | **Solução**         | Depois de algumas reunições entramos em consenso sobre enviar uma solução funcional mas não tão elegante. |  
+| **Atualização 2 nov** | Pull Requeste aceito e merjado|
