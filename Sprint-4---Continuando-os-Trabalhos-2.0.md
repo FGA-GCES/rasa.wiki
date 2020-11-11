@@ -18,9 +18,9 @@
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           | |   
-| **Pull Request**    | |
-| **O que foi feito** | |
+| **Issue**           | [#6927 - domain.yml doesn't have a 'version' key](https://github.com/RasaHQ/rasa/issues/6927) |   
+| **Pull Request**    | - |
+| **O que foi feito** | Procurei possíveis razões para o erro ocorrer. Depois de encontrar arquivos e funções relacionados com as ações que levavam ao erro, não encontrei nada que pudesse causar o problema. Perguntei se o problema não poderia ser a versão do python, já que o dono da issue usou uma versão diferente da versão recomendada (ele usou a 3.8, enquanto o rasa requer a 3.6/3.7). |
 | **Problemas**       | |
 | **Solução**         | |
 
