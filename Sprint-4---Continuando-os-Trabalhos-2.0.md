@@ -1,6 +1,6 @@
 # Data
 
-* **20/10/2020** a **29/10/2020**
+* **03/11/2020** a **12/11/2020**
 
 # Participantes
 
@@ -40,8 +40,18 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153)|   
-| **Pull Request**    | |
-| **O que foi feito** | |
+| **Pull Request**    | [#7118](https://github.com/RasaHQ/rasa/pull/7118)|
+| **O que foi feito** | Nessa sprint foram feitas as correções sugeridas pelo revisor do PR. O PR foi aprovado mas ainda não foi feito o merge.|
+| **Problemas**       | |
+| **Solução**         | |   
+
+## Sara
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#5657 - Type error in facebook.py](https://github.com/RasaHQ/rasa/issues/5657)|   
+| **Pull Request**    | [#7247](https://github.com/RasaHQ/rasa/pull/7247) |
+| **O que foi feito** | Foi adicionado tratamento de lista no método `send_custom_json` no `channels/facebook.py`. A issue foi resolvida baseada na solução apresentada pelo autor da issue. No momento o PR aguarda revisão. |
 | **Problemas**       | |
 | **Solução**         | |   
 
