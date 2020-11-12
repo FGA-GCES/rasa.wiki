@@ -29,10 +29,10 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) |   
-| **Pull Request**    | |
-| **O que foi feito** | |  
-| **Problemas**       | |
-| **Solução**         | |
+| **Pull Request**    | - |
+| **O que foi feito** | Estudo das ferramentas e conhecimentos técnicos necessário para a realização da issue. Estudo dos tokenizers e vetorização para entender como os emojis seriam interpretados. |  
+| **Problemas**       |A issue demanda um conhecimento um tanto mais aprofundado, o que dificultou para entender os caminhos de sua solução. Buscamos estudar mais o código do Rasa e bibliotecas externas necessárias, mas percebemos que precisariamos nos adentrar a conhecimentos específicos cada vez mais, demandando mais tempo para aprender sobre. |
+| **Solução**         |Resolvemos buscar uma nova issue para trabalhar na próxima sprint, visto que acordamos que tentaríamos trabalhar em cima da issue de emoji mais um asemana, para que não gaste todas nossas sprints e possamos contribuir com mais. |
 
 
 ## Rômulo e Sara
