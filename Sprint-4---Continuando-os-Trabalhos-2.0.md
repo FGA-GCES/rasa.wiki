@@ -69,9 +69,9 @@
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           | |   
-| **Pull Request**    | |   
-| **O que foi feito** | |   
-| **Problemas**       | |  
-| **Solução**         | |  
+| **Issue**           | [#2811 - Split long modules / Improve directory structure](https://github.com/RasaHQ/rasa/issues/2811)|   
+| **Pull Request**    | - |   
+| **O que foi feito** | Foi conversado com os mantenedores sobre trabalhar nessa issue e a forma de entrega da mesma. Foi pedido para que seja feito em pull request por modulo. |   
+| **Problemas**       | Inicialmente eu tinha planejado para pegar outra issue ja pré selecionada na sprint passada entretanto quando fui iniciá - la ela ja estava assigned pada outra pessoa. Entao busquei outras issues o que levou um tempo entre escolha e resposta de mantenedores. |  
+| **Solução**         | Escolher mais de uma issue para sprint para caso nao consiga fazer uma por algum motivo não demorar tanto para conseguir uma nova. |  
 
