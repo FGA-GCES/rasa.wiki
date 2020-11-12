@@ -55,15 +55,15 @@
 | **Problemas**       | |
 | **Solução**         | |   
 
-## Alexandre
+## Alexandre e Rômulo
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           | |   
-| **Pull Request**    | |   
-| **O que foi feito** | |   
-| **Problemas**       | |  
-| **Solução**         | |  
+| **Issue**           | [#7022 - Check if conversation ID is valid for all server endpoints](https://github.com/RasaHQ/rasa/issues/7022) |   
+| **Pull Request**    | [#7238](https://github.com/RasaHQ/rasa/pull/7238) |
+| **O que foi feito** | Foi criado um decorator para validar se existe uma conversa (tracker) para o conversation_id informado na url. O decorator foi utilizado nos endpoints apontados pelo mantenedor. No momento, o PR aguarda revisão. |
+| **Problemas**       | - |
+| **Solução**         | - |
 
 ## Martha
 
