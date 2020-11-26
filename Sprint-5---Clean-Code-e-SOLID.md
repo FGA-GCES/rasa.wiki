@@ -28,8 +28,8 @@
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           | - |   
-| **Pull Request**    | - |
+| **Issue**           | Não criada ainda |   
+| **Pull Request**    | Não criada ainda |
 | **O que foi feito** | Refatoração (Clean Code) da classe `Domain` |
 | **Problemas**       | - |
 | **Solução**         | - |   
@@ -37,8 +37,8 @@
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           | - |   
-| **Pull Request**    | - |
+| **Issue**           | Não criada ainda |   
+| **Pull Request**    | Não criada ainda |
 | **O que foi feito** | Refatoração (SOLID) da classe `Validator` |
 | **Problemas**       | - |
 | **Solução**         | - |   
