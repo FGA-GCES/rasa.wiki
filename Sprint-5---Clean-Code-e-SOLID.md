@@ -64,7 +64,7 @@
 | **Pull Request**    | Não criada ainda |
 | **O que foi feito** | Refatoração (Clean Code) do método `test_mitie_featurizer_train` |
 | **Problemas**       | - |
-| **Solução**         | - |   
+| **Solução**         | [Pull Request](https://github.com/FGA-GCES/rasa/pull/12) |   
 | **Descrição detalhada** | [Refatoração - test_mitie_featurizer_train](https://codeclimate.com/github/RasaHQ/rasa/tests/nlu/featurizers/test_mitie_featurizer.py/source#issue-36a1b82b7a0b5cc80fa7e9d4211a90f6) | 
 
 
