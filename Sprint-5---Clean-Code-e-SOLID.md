@@ -24,22 +24,22 @@
 | **Problemas**       | O PR anterior ainda não foi merjado e por isso não conseguimos aproveitar algumas melhorias que já fizemos |
 | **Solução**         | - |   
 
-## Henrique (Clean Code)
+## Henrique
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | - |   
 | **Pull Request**    | - |
-| **O que foi feito** | - |
+| **O que foi feito** | Refatoração (Clean Code) da classe `Domain` |
 | **Problemas**       | - |
 | **Solução**         | - |   
-| **Descrição detalhada** | [Domain](https://github.com/FGA-GCES/rasa/wiki/Henrique---Refatora%C3%A7%C3%A3o-Domain) | 
+| **Descrição detalhada** | [Refatoração - Domain](https://github.com/FGA-GCES/rasa/wiki/Henrique---Refatora%C3%A7%C3%A3o-Domain) | 
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | - |   
 | **Pull Request**    | - |
-| **O que foi feito** | - |
+| **O que foi feito** | Refatoração (SOLID) da classe `Validator` |
 | **Problemas**       | - |
 | **Solução**         | - |   
-| **Descrição detalhada** | [Validator](https://github.com/FGA-GCES/rasa/wiki/Henrique---Refatora%C3%A7%C3%A3o-Validator) | 
+| **Descrição detalhada** | [Refatoração - Validator](https://github.com/FGA-GCES/rasa/wiki/Henrique---Refatora%C3%A7%C3%A3o-Validator) | 
