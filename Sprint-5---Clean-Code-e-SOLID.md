@@ -50,7 +50,7 @@
 |-----------------|---|
 | **Issue**           | Não criada ainda |   
 | **Pull Request**    | Não criada ainda |
-| **O que foi feito** | Refatoração (Clean Code) da classe `test_count_vector_featurizer_persist_load` |
+| **O que foi feito** | Refatoração (Clean Code) do método `test_count_vector_featurizer_persist_load` |
 | **Problemas**       | - |
 | **Solução**         | - |   
 | **Descrição detalhada** | [Refatoração - test_count_vector_featurizer_persist_load](https://github.com/FGA-GCES/rasa/pull/11) | 
