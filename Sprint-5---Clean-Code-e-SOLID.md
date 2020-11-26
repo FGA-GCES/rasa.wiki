@@ -61,7 +61,7 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | Não criada ainda |   
-| **Pull Request**    | [Pull Request](https://github.com/FGA-GCES/rasa/pull/12) |
+| **Pull Request**    | [#12](https://github.com/FGA-GCES/rasa/pull/12) |
 | **O que foi feito** | Refatoração (Clean Code) do método `test_mitie_featurizer_train` |
 | **Problemas**       | A função tinha problemas com Complexidade Cognitiva e número de linhas além do permitido. |
 | **Solução**         | Refatoração para usar um método implementado que diminuia tais problemas sem gerar erros. |   
