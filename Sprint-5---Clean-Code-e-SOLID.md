@@ -42,4 +42,16 @@
 | **O que foi feito** | Refatoração (SOLID) da classe `Validator` |
 | **Problemas**       | - |
 | **Solução**         | - |   
-| **Descrição detalhada** | [Refatoração - Validator](https://github.com/FGA-GCES/rasa/wiki/Henrique---Refatora%C3%A7%C3%A3o-Validator) | 
+| **Descrição detalhada** | [Refatoração - Validator](https://github.com/FGA-GCES/rasa/wiki/Henrique---Refatora%C3%A7%C3%A3o-Validator) |
+
+## Lucas
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | Não criada ainda |   
+| **Pull Request**    | Não criada ainda |
+| **O que foi feito** | Refatoração (Clean Code) da classe `test_count_vector_featurizer_persist_load` |
+| **Problemas**       | - |
+| **Solução**         | - |   
+| **Descrição detalhada** | [Refatoração - test_count_vector_featurizer_persist_load](https://github.com/FGA-GCES/rasa/pull/11) | 
+ 
