@@ -31,3 +31,7 @@ As classes derivadas são utilizáveis através da interface
 | - | [ValidatorIntent](https://github.com/FGA-GCES/rasa/blob/408c3c1d5b0616e2845e39077d80338f8569cf18/rasa/validator.py#L48) |
 | - | [ValidatorUtterance](https://github.com/FGA-GCES/rasa/blob/408c3c1d5b0616e2845e39077d80338f8569cf18/rasa/validator.py#L135) |
 | [Validator](https://github.com/RasaHQ/rasa/blob/5e55ff230f6c437091b62b6eed6c900f4fcb3425/rasa/validator.py#L25) | [Validator](https://github.com/FGA-GCES/rasa/blob/408c3c1d5b0616e2845e39077d80338f8569cf18/rasa/validator.py#L221) |
+
+## Referências
+- [Slides - SOLID](https://github.com/FGA-GCES/A-disciplina/blob/master/slides/Slides%20-%20SOLID.pdf)
+- [Baeldung - A Solid Guide to SOLID Principles](https://www.baeldung.com/solid-principles)
