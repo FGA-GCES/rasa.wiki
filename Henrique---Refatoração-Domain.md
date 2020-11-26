@@ -51,3 +51,6 @@ O Rasa tem um padrão para escrita de comentários em métodos. Esse padrão est
 | [add_knowledge_base_slots](https://github.com/RasaHQ/rasa/blob/5e55ff230f6c437091b62b6eed6c900f4fcb3425/rasa/shared/core/domain.py#L711) | [add_knowledge_base_slots](https://github.com/FGA-GCES/rasa/blob/0afac66e257162f5e484d33ed01daec11fc8dbf5/rasa/shared/core/domain.py#L742) |
 | [raise_action_not_found_exception](https://github.com/RasaHQ/rasa/blob/5e55ff230f6c437091b62b6eed6c900f4fcb3425/rasa/shared/core/domain.py#L747) | [raise_action_not_found_exception](https://github.com/FGA-GCES/rasa/blob/0afac66e257162f5e484d33ed01daec11fc8dbf5/rasa/shared/core/domain.py#L778) |
 | [check_missing_templates](https://github.com/RasaHQ/rasa/blob/5e55ff230f6c437091b62b6eed6c900f4fcb3425/rasa/shared/core/domain.py#L1406) | [check_missing_templates](https://github.com/FGA-GCES/rasa/blob/0afac66e257162f5e484d33ed01daec11fc8dbf5/rasa/shared/core/domain.py#L1445) |
+
+## Referências
+- [Slides - Clean Code](https://github.com/FGA-GCES/A-disciplina/blob/master/slides/Slides%20-%20Clean%20Code.pdf)
