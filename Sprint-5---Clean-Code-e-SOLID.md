@@ -51,8 +51,8 @@
 | **Issue**           | Não criada ainda |   
 | **Pull Request**    | Não criada ainda |
 | **O que foi feito** | Refatoração (Clean Code) do método `test_count_vector_featurizer_persist_load` |
-| **Problemas**       | - |
-| **Solução**         | - |   
+| **Problemas**       | Trecho de código repetitivo e com declaração ruim |
+| **Solução**         | Desacoplamento da lógica de atribuição para uma função |   
 | **Descrição detalhada** | [Refatoração - test_count_vector_featurizer_persist_load](https://github.com/FGA-GCES/rasa/pull/11) | 
 
 
