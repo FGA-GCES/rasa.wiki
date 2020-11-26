@@ -19,7 +19,7 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) |   
-| **Pull Request**    | - |
+| **Pull Request**    | [#7383](https://github.com/RasaHQ/rasa/pull/7383) |
 | **O que foi feito** | Devido ao grande número de alterações que a issue demanda, o mantenedor sugeriu que fossem feitos vários PRs para a issue. Nessa sprint a dupla trabalhou nos módulos `core` e `utils`. |
 | **Problemas**       | O PR anterior ainda não foi merjado e por isso não conseguimos aproveitar algumas melhorias que já fizemos |
 | **Solução**         | - |   
