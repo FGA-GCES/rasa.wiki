@@ -54,4 +54,15 @@
 | **Problemas**       | - |
 | **Solução**         | - |   
 | **Descrição detalhada** | [Refatoração - test_count_vector_featurizer_persist_load](https://github.com/FGA-GCES/rasa/pull/11) | 
+
+## Alexandre Miguel
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | Modificações associadas à [Issue #7022 - Check if conversation ID is valid for all server endpoints](https://github.com/RasaHQ/rasa/issues/7022)|   
+| **Pull Request**    | Modificações associadas ao [PR #7238 Validate Conversation ID](https://github.com/RasaHQ/rasa/pull/7238#) |
+| **O que foi feito** | Aplicação de técnicas de Clean Code nos módulos de `server` e `tracker_store` |
+| **Problemas**       | - |
+| **Solução**         | - |   
+| **Descrição detalhada** | Refatoração (Clean Code) do arquivo `server.py` nas funções `ensure_conversation_exists` e no arquivo `tracker_store.py`  | 
  
