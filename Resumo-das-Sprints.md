@@ -8,7 +8,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Henrique
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| | Letícia |  |  |  |  |
+|[#3998 - Print out "Failed stories written to results/failed_stories.md" at the end of running rasa test core](https://github.com/RasaHQ/rasa/issues/3998) | Letícia |[#6793 - Add print to confirm that the failed_test_stories.yml has been saved](https://github.com/RasaHQ/rasa/pull/6793)| Sim |  |  |
 
 # Sprint 2
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-2---Dividas-T%C3%A9cnicas).
