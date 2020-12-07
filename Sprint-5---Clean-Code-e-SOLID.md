@@ -79,3 +79,13 @@
 | **Solução**         | - |   
 | **Descrição detalhada** | Refatoração (Clean Code) do arquivo `server.py` nas funções `ensure_conversation_exists` e no arquivo `tracker_store.py`  | 
  
+## Martha
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#2811 - Split long modules / Improve directory structure](https://github.com/RasaHQ/rasa/issues/2811) |   
+| **Pull Request**    | - |
+| **O que foi feito** | Nenhuma atividade foi realizada nesse sprint. |
+| **Problemas**       | - |
+| **Solução**         | - |
+  
