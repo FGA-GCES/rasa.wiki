@@ -151,7 +151,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Rômulo
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Sara | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não(foi aprovado, mas não merjado) | 1 | 0 |
+|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Sara | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não (foi aprovado, mas não merjado) | 1 | 0 |
 |[#7022 - Check if conversation ID is valid for all server endpoints](https://github.com/RasaHQ/rasa/issues/7022) | Alexandre | [#7238](https://github.com/RasaHQ/rasa/pull/7238) | Não | 0 | 3 |
 
 ## Alexandre Miguel
@@ -201,7 +201,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Rômulo
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Sara | [#7118](https://github.com/RasaHQ/rasa/pull/7118)| Tag de ready to merge mas o bot se recusou a merjar (??) | 2 | 0 |
+|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Sara | [#7118](https://github.com/RasaHQ/rasa/pull/7118)| Não (foi aprovado, mas não merjado)| 2 | 0 |
 |[#7022 - Check if conversation ID is valid for all server endpoints](https://github.com/RasaHQ/rasa/issues/7022) | Alexandre | [#7238](https://github.com/RasaHQ/rasa/pull/7238) | Não | 0 | 3 |
 
 ## Alexandre Miguel
