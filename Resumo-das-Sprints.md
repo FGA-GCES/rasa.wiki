@@ -10,6 +10,11 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |--|--|--|--|--|--|
 |[#3998 - Print out "Failed stories written to results/failed_stories.md" at the end of running rasa test core](https://github.com/RasaHQ/rasa/issues/3998) | Letícia |[#6793](https://github.com/RasaHQ/rasa/pull/6793)| Sim |  |  |
 
+## Lucas 
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#6571 - Add model name to the logs in CLI](https://github.com/RasaHQ/rasa/issues/6571) | Letícia |[#6840](https://github.com/RasaHQ/rasa/pull/6840)| Sim | 0 | 5 |
+
 # Sprint 2
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-2---Dividas-T%C3%A9cnicas).
 ## Sara
@@ -23,6 +28,12 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |[#6759 - Mention the State of Telemetry during rasa init](https://github.com/RasaHQ/rasa/issues/6759) | Letícia e Lucas |[#7013](https://github.com/RasaHQ/rasa/pull/7013) | Não (foi aprovado, mas não merjado) |  |  |
 |[#7009 - Module imported twice](https://github.com/RasaHQ/rasa/issues/7009) | Letícia e Lucas |[#7014](https://github.com/RasaHQ/rasa/pull/7014) | Sim |  |  |
 
+## Lucas
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#6759 - Mention the State of Telemetry during rasa init](https://github.com/RasaHQ/rasa/issues/6759) | Letícia e Henrique |[#7013](https://github.com/RasaHQ/rasa/pull/7013) | Não (foi aprovado, mas não merjado) | 0 | 2 |
+|[#7009 - Module imported twice](https://github.com/RasaHQ/rasa/issues/7009) | Letícia e Henrique |[#7014](https://github.com/RasaHQ/rasa/pull/7014) | Sim | 0 | 3 |
+
 # Sprint 3
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-3---Continuando-os-trabalhos).
 ## Sara
@@ -34,6 +45,13 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
 |[#6963 - Additions to information collected by telemetry](https://github.com/RasaHQ/rasa/issues/6963) | - | - | - | - | - |
+
+## Lucas
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Letícia |- | - | 0 | 0 |
+|[#7000 - Improve logging messages for file format recognition during training](https://github.com/RasaHQ/rasa/issues/7000) | Letícia |- | - | 0 | 0 |
+
 
 # Sprint 4
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-4---Continuando-os-Trabalhos-2.0).
@@ -48,6 +66,11 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |--|--|--|--|--|--|
 |[#6927 - domain.yml doesn't have a 'version' key](https://github.com/RasaHQ/rasa/issues/6927) | - | - | - | - | - |
 
+## Lucas
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Letícia |- | - | 0 | 0 |
+
 # Sprint 5
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-5---Clean-Code-e-SOLID).
 ## Sara
@@ -59,3 +82,8 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
 | | - |  |  |  |  |
+
+## Lucas
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|-| - | [#11](https://github.com/FGA-GCES/rasa/pull/11) | Não | 2 | 0 |
