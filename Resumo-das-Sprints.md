@@ -8,7 +8,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Henrique
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-|[#3998 - Print out "Failed stories written to results/failed_stories.md" at the end of running rasa test core](https://github.com/RasaHQ/rasa/issues/3998) | Letícia |[#6793 - Add print to confirm that the failed_test_stories.yml has been saved](https://github.com/RasaHQ/rasa/pull/6793)| Sim |  |  |
+|[#3998 - Print out "Failed stories written to results/failed_stories.md" at the end of running rasa test core](https://github.com/RasaHQ/rasa/issues/3998) | Letícia |[#6793](https://github.com/RasaHQ/rasa/pull/6793)| Sim |  |  |
 
 # Sprint 2
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-2---Dividas-T%C3%A9cnicas).
@@ -20,7 +20,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Henrique
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| | Letícia e Lucas |  |  |  |  |
+|[#6759 - Mention the State of Telemetry during rasa init](https://github.com/RasaHQ/rasa/issues/6759) | Letícia e Lucas |[#7013](https://github.com/RasaHQ/rasa/pull/7013) | Não (foi aprovado, mas não merjado) |  |  |
 
 # Sprint 3
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-3---Continuando-os-trabalhos).
