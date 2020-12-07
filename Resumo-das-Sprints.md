@@ -40,7 +40,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Sara
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|------|--|
-|[#5657 - Type error in facebook.py](https://github.com/RasaHQ/rasa/issues/5657) | - | [#7247](https://github.com/RasaHQ/rasa/pull/7247) | Não  | 1 | - |
+|[#5657 - Type error in facebook.py](https://github.com/RasaHQ/rasa/issues/5657) | - | [#7247](https://github.com/RasaHQ/rasa/pull/7247) | Não  | 2 | - |
 |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não  | 4 | 0 |
 
 ## Henrique
