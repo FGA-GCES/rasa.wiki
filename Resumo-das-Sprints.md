@@ -5,6 +5,11 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |--|--|--|--|--|--|
 |[#4341 - Accept pathlib model path](https://github.com/RasaHQ/rasa/issues/4341) | Henrique | [#6826](https://github.com/RasaHQ/rasa/pull/6826) | Sim | 0 | 2 |
 
+## Henrique
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+| | Letícia |  |  |  |  |
+
 # Sprint 2
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-2---Dividas-T%C3%A9cnicas).
 ## Sara
@@ -12,6 +17,10 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |--|--|--|--|------|--|
 |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não | 4 | 0 |
 
+## Henrique
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+| | Letícia e Lucas |  |  |  |  |
 
 # Sprint 3
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-3---Continuando-os-trabalhos).
@@ -19,6 +28,11 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|------|--|
 |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não  | 4 | 0 |
+
+## Henrique
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+| | - |  |  |  |  |
 
 # Sprint 4
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-4---Continuando-os-Trabalhos-2.0).
@@ -28,9 +42,19 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |[#5657 - Type error in facebook.py](https://github.com/RasaHQ/rasa/issues/5657) | - | [#7247](https://github.com/RasaHQ/rasa/pull/7247) | Não  | 1 | - |
 |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não  | 4 | 0 |
 
+## Henrique
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+| | - |  |  |  |  |
+
 # Sprint 5
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-5---Clean-Code-e-SOLID).
 ## Sara
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|------|--|
 |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7383](https://github.com/RasaHQ/rasa/pull/7383) | Não  | 4 | 0 |
+
+## Henrique
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+| | - |  |  |  |  |
