@@ -32,6 +32,12 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |--|--|--|--|--|--|
 |[#6603 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/issues/6603) | Alexandre | [#6879 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/pull/6879) <br> [#6914 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/pull/6914) | Sim | 1 | 7 |
 
+## Alexandre Miguel
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#6603 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/issues/6603) | Rômulo | [#6879 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/pull/6879) <br> [#6914 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/pull/6914) | Sim | 0 | 8 |
+
+
 
 # Sprint 2
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-2---Dividas-T%C3%A9cnicas).
@@ -68,6 +74,12 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |--|--|--|--|--|--|
 |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Sara | - | - | 1 | 0 |
 
+## Alexandre Miguel
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) | Martha | [#7026](https://github.com/RasaHQ/rasa/pull/7026) | Sim | 0 | 3 |
+
+
 # Sprint 3
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-3---Continuando-os-trabalhos).
 ## Sara
@@ -101,6 +113,12 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
 |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Sara | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não | 1 | 0 |
+
+## Alexandre Miguel
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) | Martha | [#7026](https://github.com/RasaHQ/rasa/pull/7026) | Sim | 1 | 2 |
+
 
 # Sprint 4
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-4---Continuando-os-Trabalhos-2.0).
@@ -136,6 +154,11 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Sara | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não(foi aprovado, mas não merjado) | 1 | 0 |
 |[#7022 - Check if conversation ID is valid for all server endpoints](https://github.com/RasaHQ/rasa/issues/7022) | Alexandre | [#7238](https://github.com/RasaHQ/rasa/pull/7238) | Não | 0 | 3 |
 
+## Alexandre Miguel
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#7022 - Check if conversation ID is valid for all server endpoints](https://github.com/RasaHQ/rasa/issues/7022) | Rômulo | [#7238](https://github.com/RasaHQ/rasa/pull/7238) | Não | 0 | 3 |
+
 # Sprint 5
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-5---Clean-Code-e-SOLID).
 ## Sara
@@ -168,6 +191,10 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |--|--|--|--|--|--|
 |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Sara | [#7383](https://github.com/RasaHQ/rasa/pull/7383)| Não | 1 | 0 |
 
+## Alexandre Miguel
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#7022 - Check if conversation ID is valid for all server endpoints](https://github.com/RasaHQ/rasa/issues/7022) | Rômulo | [#7238](https://github.com/RasaHQ/rasa/pull/7238) | Não | 1 | 0 |
 
 # Sprint 6
 
@@ -176,3 +203,8 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |--|--|--|--|--|--|
 |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Sara | [#7118](https://github.com/RasaHQ/rasa/pull/7118)| Tag de ready to merge mas o bot se recusou a merjar (??) | 2 | 0 |
 |[#7022 - Check if conversation ID is valid for all server endpoints](https://github.com/RasaHQ/rasa/issues/7022) | Alexandre | [#7238](https://github.com/RasaHQ/rasa/pull/7238) | Não | 0 | 3 |
+
+## Alexandre Miguel
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#7022 - Check if conversation ID is valid for all server endpoints](https://github.com/RasaHQ/rasa/issues/7022) | Rômulo | [#7238](https://github.com/RasaHQ/rasa/pull/7238) | Não | 0 | 3 |
