@@ -44,7 +44,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Sara
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|------|--|
-|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não | 4 | 0 |
+|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | - | - | - | 0 |
 
 ## Henrique
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
@@ -85,7 +85,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Sara
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|------|--|
-|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não  | 4 | 0 |
+|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não  | 2 | 0 |
 
 ## Henrique
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
@@ -125,8 +125,8 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Sara
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|------|--|
-|[#5657 - Type error in facebook.py](https://github.com/RasaHQ/rasa/issues/5657) | - | [#7247](https://github.com/RasaHQ/rasa/pull/7247) | Não  | 2 | - |
-|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não  | 4 | 0 |
+|[#5657 - Type error in facebook.py](https://github.com/RasaHQ/rasa/issues/5657) | - | [#7247](https://github.com/RasaHQ/rasa/pull/7247) | Não  | 1 | - |
+|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não (foi aprovado, mas não merjado)  | 2 | 0 |
 
 ## Henrique
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
@@ -164,7 +164,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Sara
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|------|--|
-|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7383](https://github.com/RasaHQ/rasa/pull/7383) | Não  | 4 | 0 |
+|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7383](https://github.com/RasaHQ/rasa/pull/7383) | Não  | 1 | 0 |
 
 ## Henrique
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
@@ -197,6 +197,12 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |[#7022 - Check if conversation ID is valid for all server endpoints](https://github.com/RasaHQ/rasa/issues/7022) | Rômulo | [#7238](https://github.com/RasaHQ/rasa/pull/7238) | Não | 1 | 0 |
 
 # Sprint 6
+
+## Sara
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|------|--|
+|[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7383](https://github.com/RasaHQ/rasa/pull/7383) | Não  | 3 | 0 |
+|[#5657 - Type error in facebook.py](https://github.com/RasaHQ/rasa/issues/5657) | - | [#7247](https://github.com/RasaHQ/rasa/pull/7247) | Não  | 1 | - |
 
 ## Rômulo
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
