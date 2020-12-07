@@ -37,7 +37,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 | Integrante | Issue | Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|--|
 | Sara |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não  | 2 | 0 |
-| Henrique |[#6963 - Additions to information collected by telemetry](https://github.com/RasaHQ/rasa/issues/6963) | - | - | - | - | - |
+| Henrique |[#6963 - Additions to information collected by telemetry](https://github.com/RasaHQ/rasa/issues/6963) | - | - | - | 0 | 0 |
 | Lucas |[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Letícia |- | - | 0 | 0 |
 | Lucas |[#7000 - Improve logging messages for file format recognition during training](https://github.com/RasaHQ/rasa/issues/7000) | Letícia |- | - | 0 | 0 |
 | Letícia |[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Letícia |- | - | 0 | 0 |
@@ -54,7 +54,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |--|--|--|--|--|--|--|
 | Sara |[#5657 - Type error in facebook.py](https://github.com/RasaHQ/rasa/issues/5657) | - | [#7247](https://github.com/RasaHQ/rasa/pull/7247) | Não  | 1 | - |
 | Sara |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7118](https://github.com/RasaHQ/rasa/pull/7118) | Não (foi aprovado, mas não merjado)  | 2 | 0 |
-| Henrique |[#6927 - domain.yml doesn't have a 'version' key](https://github.com/RasaHQ/rasa/issues/6927) | - | - | - | - | - |
+| Henrique |[#6927 - domain.yml doesn't have a 'version' key](https://github.com/RasaHQ/rasa/issues/6927) | - | - | - | 0 | 0 |
 | Lucas |[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Letícia |- | - | 0 | 0 |
 | Letícia |[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Lucas |- | - | 0 | 0 |
 | Letícia |[#7000 - Improve logging messages for file format recognition during training](https://github.com/RasaHQ/rasa/issues/7000) | Letícia |- | - | 0 | 0 |
