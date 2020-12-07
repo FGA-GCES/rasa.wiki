@@ -15,6 +15,12 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |--|--|--|--|--|--|
 |[#6571 - Add model name to the logs in CLI](https://github.com/RasaHQ/rasa/issues/6571) | Letícia |[#6840](https://github.com/RasaHQ/rasa/pull/6840)| Sim | 0 | 5 |
 
+## Letícia
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#6571 - Add model name to the logs in CLI](https://github.com/RasaHQ/rasa/issues/6571) | Lucas |[#6840](https://github.com/RasaHQ/rasa/pull/6840)| Sim | 0 | 5 |
+|[#3998 - Print out "Failed stories written to results/failed_stories.md" at the end of running rasa test core](https://github.com/RasaHQ/rasa/issues/3998) | Henrique |[#6793](https://github.com/RasaHQ/rasa/pull/6793)| Sim | 0 | 1 |
+
 # Sprint 2
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-2---Dividas-T%C3%A9cnicas).
 ## Sara
