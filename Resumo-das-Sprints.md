@@ -64,6 +64,11 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Letícia |- | - | 0 | 0 |
 |[#7000 - Improve logging messages for file format recognition during training](https://github.com/RasaHQ/rasa/issues/7000) | Letícia |- | - | 0 | 0 |
 
+## Letícia
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Letícia |- | - | 0 | 0 |
+|[#7000 - Improve logging messages for file format recognition during training](https://github.com/RasaHQ/rasa/issues/7000) | Lucas |- | - | 0 | 0 |
 
 # Sprint 4
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-4---Continuando-os-Trabalhos-2.0).
@@ -83,6 +88,12 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |--|--|--|--|--|--|
 |[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Letícia |- | - | 0 | 0 |
 
+## Letícia
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Lucas |- | - | 0 | 0 |
+|[#7000 - Improve logging messages for file format recognition during training](https://github.com/RasaHQ/rasa/issues/7000) | Letícia |- | - | 0 | 0 |
+
 # Sprint 5
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-5---Clean-Code-e-SOLID).
 ## Sara
@@ -99,3 +110,8 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
 |-| - | [#11](https://github.com/FGA-GCES/rasa/pull/11) | Não | 2 | 0 |
+
+## Letícia
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|-| - | [#12](https://github.com/FGA-GCES/rasa/pull/12) | Não | 2 | 0 |
