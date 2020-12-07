@@ -40,6 +40,12 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |[#6759 - Mention the State of Telemetry during rasa init](https://github.com/RasaHQ/rasa/issues/6759) | Letícia e Henrique |[#7013](https://github.com/RasaHQ/rasa/pull/7013) | Não (foi aprovado, mas não merjado) | 0 | 2 |
 |[#7009 - Module imported twice](https://github.com/RasaHQ/rasa/issues/7009) | Letícia e Henrique |[#7014](https://github.com/RasaHQ/rasa/pull/7014) | Sim | 0 | 3 |
 
+## Letícia
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#6759 - Mention the State of Telemetry during rasa init](https://github.com/RasaHQ/rasa/issues/6759) | Lucas e Henrique |[#7013](https://github.com/RasaHQ/rasa/pull/7013) | Não (foi aprovado, mas não merjado) | 1 | 2 |
+|[#7009 - Module imported twice](https://github.com/RasaHQ/rasa/issues/7009) | Lucas e Henrique |[#7014](https://github.com/RasaHQ/rasa/pull/7014) | Sim | 0 | 3 |
+
 # Sprint 3
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-3---Continuando-os-trabalhos).
 ## Sara
