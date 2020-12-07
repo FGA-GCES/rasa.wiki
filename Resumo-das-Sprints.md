@@ -37,8 +37,8 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Henrique
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-|[#6759 - Mention the State of Telemetry during rasa init](https://github.com/RasaHQ/rasa/issues/6759) | Letícia e Lucas |[#7013](https://github.com/RasaHQ/rasa/pull/7013) | Não (foi aprovado, mas não merjado) |  |  |
-|[#7009 - Module imported twice](https://github.com/RasaHQ/rasa/issues/7009) | Letícia e Lucas |[#7014](https://github.com/RasaHQ/rasa/pull/7014) | Sim |  |  |
+|[#6759 - Mention the State of Telemetry during rasa init](https://github.com/RasaHQ/rasa/issues/6759) | Letícia e Lucas |[#7013](https://github.com/RasaHQ/rasa/pull/7013) | Não (foi aprovado, mas não merjado) | 0 | 2 |
+|[#7009 - Module imported twice](https://github.com/RasaHQ/rasa/issues/7009) | Letícia e Lucas |[#7014](https://github.com/RasaHQ/rasa/pull/7014) | Sim |  0| 3 |
 
 ## Lucas
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
