@@ -9,6 +9,9 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
 |[#3998 - Print out "Failed stories written to results/failed_stories.md" at the end of running rasa test core](https://github.com/RasaHQ/rasa/issues/3998) | Letícia |[#6793](https://github.com/RasaHQ/rasa/pull/6793)| Sim | 6 | 1 |
+|Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+|[#4341 - Accept pathlib model path](https://github.com/RasaHQ/rasa/issues/4341) | Sara | [#6826](https://github.com/RasaHQ/rasa/pull/6826) | Sim | 2 | 2 |
 
 ## Lucas 
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
