@@ -8,7 +8,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Henrique
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-|[#3998 - Print out "Failed stories written to results/failed_stories.md" at the end of running rasa test core](https://github.com/RasaHQ/rasa/issues/3998) | Letícia |[#6793](https://github.com/RasaHQ/rasa/pull/6793)| Sim |  |  |
+|[#3998 - Print out "Failed stories written to results/failed_stories.md" at the end of running rasa test core](https://github.com/RasaHQ/rasa/issues/3998) | Letícia |[#6793](https://github.com/RasaHQ/rasa/pull/6793)| Sim | 6 | 1 |
 
 ## Lucas 
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
