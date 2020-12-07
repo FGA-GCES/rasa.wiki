@@ -33,7 +33,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Henrique
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| | - |  |  |  |  |
+|[#6963 - Additions to information collected by telemetry](https://github.com/RasaHQ/rasa/issues/6963) | - | - | - | - | - |
 
 # Sprint 4
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-4---Continuando-os-Trabalhos-2.0).
@@ -46,7 +46,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Henrique
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| | - |  |  |  |  |
+|[#6927 - domain.yml doesn't have a 'version' key](https://github.com/RasaHQ/rasa/issues/6927) | - | - | - | - | - |
 
 # Sprint 5
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-5---Clean-Code-e-SOLID).
