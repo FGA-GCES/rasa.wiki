@@ -29,7 +29,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 | Letícia |[#6759 - Mention the State of Telemetry during rasa init](https://github.com/RasaHQ/rasa/issues/6759) | Lucas e Henrique |[#7013](https://github.com/RasaHQ/rasa/pull/7013) | Não (foi aprovado, mas não merjado) | 1 | 2 |
 | Letícia |[#7009 - Module imported twice](https://github.com/RasaHQ/rasa/issues/7009) | Lucas e Henrique |[#7014](https://github.com/RasaHQ/rasa/pull/7014) | Sim | 0 | 3 |
 | Martha |[#6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) | Alexandre | [#7026](https://github.com/RasaHQ/rasa/pull/7026) | Não | 0 | 3 |
-| Alexandre Miguel |[#6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) | Martha | [#7026](https://github.com/RasaHQ/rasa/pull/7026) | Sim | 0 | 3 |
+| Alexandre Miguel |[#6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) | Martha | [#7026](https://github.com/RasaHQ/rasa/pull/7026) | Não | 0 | 3 |
 
 
 # Sprint 3
