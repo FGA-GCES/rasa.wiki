@@ -86,3 +86,4 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 | Rômulo |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Sara | [#7118](https://github.com/RasaHQ/rasa/pull/7118)| Não (foi aprovado, mas não merjado)| 2 | 0 |
 | Rômulo |[#7022 - Check if conversation ID is valid for all server endpoints](https://github.com/RasaHQ/rasa/issues/7022) | Alexandre | [#7238](https://github.com/RasaHQ/rasa/pull/7238) | Não | 0 | 3 |
 | Alexandre Miguel |[#7022 - Check if conversation ID is valid for all server endpoints](https://github.com/RasaHQ/rasa/issues/7022) | Rômulo | [#7238](https://github.com/RasaHQ/rasa/pull/7238) | Não | 0 | 3 |
+| Alexandre Miguel e Rômulo |[#7462 - Interactive story counter doesn't update](https://github.com/RasaHQ/rasa/issues/7462) | Alexandre Miguel e Rômulo | Issue criada pelos membros | Não | - | - |
