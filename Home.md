@@ -11,7 +11,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 | Lucas |[#6571 - Add model name to the logs in CLI](https://github.com/RasaHQ/rasa/issues/6571) | Letícia |[#6840](https://github.com/RasaHQ/rasa/pull/6840)| Sim | 0 | 5 |
 | Rômulo |[#6603 - Export data from interactive learning broken](https://github.com/RasaHQ/rasa/issues/6603) | Alexandre | [#6879](https://github.com/RasaHQ/rasa/pull/6879) <br> [#6914](https://github.com/RasaHQ/rasa/pull/6914) | Sim | 1 | 7 |
 | Alexandre Miguel |[#6603 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/issues/6603) | Rômulo | [#6879](https://github.com/RasaHQ/rasa/pull/6879) <br> [#6914](https://github.com/RasaHQ/rasa/pull/6914) | Sim | 0 | 7 |
-| Alexandre Miguel |[#6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) | Alexandre | - | - | 0 | 0 |
+| Alexandre Miguel |[#6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) | Martha | - | - | 0 | 0 |
 | Martha |[#6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) | Alexandre | - | - | 0 | 0 |
 
 
@@ -42,7 +42,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 | Henrique |[#6963 - Additions to information collected by telemetry](https://github.com/RasaHQ/rasa/issues/6963) | - | - | - | 0 | 0 |
 | Lucas |[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Letícia |- | - | 0 | 0 |
 | Lucas |[#7000 - Improve logging messages for file format recognition during training](https://github.com/RasaHQ/rasa/issues/7000) | Letícia |- | - | 0 | 0 |
-| Letícia |[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Letícia |- | - | 0 | 0 |
+| Letícia |[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Lucas |- | - | 0 | 0 |
 | Letícia |[#7000 - Improve logging messages for file format recognition during training](https://github.com/RasaHQ/rasa/issues/7000) | Lucas |- | - | 0 | 0 |
 | Martha |[#6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) | Alexandre | [#7026](https://github.com/RasaHQ/rasa/pull/7026) | Sim | 2 | 2 |
 | Alexandre Miguel |[#6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) | Martha | [#7026](https://github.com/RasaHQ/rasa/pull/7026) | Sim | 1 | 2 |
@@ -62,7 +62,6 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 | Henrique |[#6927 - domain.yml doesn't have a 'version' key](https://github.com/RasaHQ/rasa/issues/6927) | - | - | - | 0 | 0 |
 | Lucas |[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Letícia |- | - | 0 | 0 |
 | Letícia |[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Lucas |- | - | 0 | 0 |
-| Letícia |[#7000 - Improve logging messages for file format recognition during training](https://github.com/RasaHQ/rasa/issues/7000) | Letícia |- | - | 0 | 0 |
 
 # Sprint 5
 Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-5---Clean-Code-e-SOLID).
