@@ -69,7 +69,8 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 | Integrante | Issue | Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|--|
 | Sara |[#3153 - consider replacing os.path uses with pathlib](https://github.com/RasaHQ/rasa/issues/3153) | Rômulo | [#7383](https://github.com/RasaHQ/rasa/pull/7383) | Não  | 1 | 0 |
-| Henrique | | - |  |  |  |  |
+| Henrique | - | - | [#9](https://github.com/FGA-GCES/rasa/pull/9) | Não | 4 | 0 |
+| Henrique | - | - | [#10](https://github.com/FGA-GCES/rasa/pull/10) | Não | 3 | 0 |
 | Lucas |-| - | [#11](https://github.com/FGA-GCES/rasa/pull/11) | Não | 2 | 0 |
 | Letícia |-| - | [#12](https://github.com/FGA-GCES/rasa/pull/12) | Não | 2 | 0 |
 | Martha |[#2811 - Split long modules / Improve directory structure](https://github.com/RasaHQ/rasa/issues/2811) | - | Não realizado | - | 0 | 0 |
