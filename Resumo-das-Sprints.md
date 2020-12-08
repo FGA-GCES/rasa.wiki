@@ -179,7 +179,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Letícia
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-|-| - | [#12](https://github.com/FGA-GCES/rasa/pull/12) | Não | 2 | 0 |
+|[Code Climate - Rasa](https://codeclimate.com/github/RasaHQ/rasa/tests/nlu/featurizers/test_mitie_featurizer.py/source#issue-36a1b82b7a0b5cc80fa7e9d4211a90f6)| - | [#12](https://github.com/FGA-GCES/rasa/pull/12) | Não | 2 | 0 |
 
 ## Martha
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
