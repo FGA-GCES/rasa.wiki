@@ -11,7 +11,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 | Letícia |[#3998 - Print out "Failed stories written to results/failed_stories.md" at the end of running rasa test core](https://github.com/RasaHQ/rasa/issues/3998) | Henrique |[#6793](https://github.com/RasaHQ/rasa/pull/6793)| Sim | 0 | 1 |
 | Martha |[#6133 - Format tracker state for logging](https://github.com/RasaHQ/rasa/issues/6133) | Alexandre | - | - | 0 | 0 |
 | Rômulo |[#6603 - Export data from interactive learning broken](https://github.com/RasaHQ/rasa/issues/6603) | Alexandre | [#6879](https://github.com/RasaHQ/rasa/pull/6879) <br> [#6914](https://github.com/RasaHQ/rasa/pull/6914) | Sim | 1 | 7 |
-| Alexandre Miguel |[#6603 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/issues/6603) | Rômulo | [#6879](https://github.com/RasaHQ/rasa/pull/6879) <br> [#6914](https://github.com/RasaHQ/rasa/pull/6914) | Sim | 0 | 8 |
+| Alexandre Miguel |[#6603 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/issues/6603) | Rômulo | [#6879](https://github.com/RasaHQ/rasa/pull/6879) <br> [#6914](https://github.com/RasaHQ/rasa/pull/6914) | Sim | 0 | 7 |
 
 
 # Sprint 2
