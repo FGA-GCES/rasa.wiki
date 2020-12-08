@@ -35,7 +35,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 ## Alexandre Miguel
 |Issue| Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-|[#6603 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/issues/6603) | Rômulo | [#6879 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/pull/6879) <br> [#6914 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/pull/6914) | Sim | 0 | 8 |
+|[#6603 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/issues/6603) | Rômulo | [#6879 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/pull/6879) <br> [#6914 - Export data from interactive learning broken ](https://github.com/RasaHQ/rasa/pull/6914) | Sim | 0 | 7 |
 
 
 
