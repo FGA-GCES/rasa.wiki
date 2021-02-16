@@ -1,6 +1,7 @@
 # Refatoração - Classe Validator
 
 ## Responsável pela Refatoração
+
 | Aluno | Matrícula |
 |-|-|
 | Henrique Martins | 17/0050394 |
@@ -25,6 +26,7 @@ Ao adicionar a interface `ValidatorInterface`, não é necessário modificar cla
 As classes derivadas são utilizáveis através da interface
 
 ## Comparação entre as Versões
+
 | Original | Refatorado |
 |-|-|
 | - | [ValidatorInterface](https://github.com/FGA-GCES/rasa/blob/408c3c1d5b0616e2845e39077d80338f8569cf18/rasa/validator.py#L25) |

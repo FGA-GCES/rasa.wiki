@@ -1,6 +1,7 @@
 # Refatoração - Classe Domain
 
 ## Responsável pela Refatoração
+
 | Aluno | Matrícula |
 |-|-|
 | Henrique Martins | 17/0050394 |
@@ -30,6 +31,7 @@ A composição de métodos foi aplicada em algumas funções, fazendo com que os
 O Rasa tem um padrão para escrita de comentários em métodos. Esse padrão está sendo estudado e aplicado nos métodos necessários
 
 ## Comparação entre as Versões
+
 | Original | Refatorado |
 |-|-|
 | - | [merge_if_is_domain](https://github.com/FGA-GCES/rasa/blob/0afac66e257162f5e484d33ed01daec11fc8dbf5/rasa/shared/core/domain.py#L204) |
