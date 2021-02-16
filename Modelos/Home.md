@@ -1,2 +1,0 @@
-- [Modelo de documentação para sprint](/Modelos/Modelo-documento-de-sprint)
-- [Modelo de resumo das sprints](/Modelos/Modelo-resumo-das-sprints)

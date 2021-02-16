@@ -1,4 +1,4 @@
-- [Home](/Home)
-- [**2020/0**](/2020-0/Resumo-2020-0)
-   - [Resumo das Sprints](/2020-0/Resumo-das-Sprints)
-- [Modelos](/Modelos/Home)
+- [Home](https://github.com/FGA-GCES/rasa/wiki/Home)
+- [**2020/0**](https://github.com/FGA-GCES/rasa/wiki/Resumo-2020-0)
+   - [Resumo das Sprints](https://github.com/FGA-GCES/rasa/wiki/Resumo-das-Sprints)
+- [Modelos](https://github.com/FGA-GCES/rasa/wiki/Modelos)

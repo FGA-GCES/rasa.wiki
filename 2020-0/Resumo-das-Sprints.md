@@ -1,6 +1,6 @@
 # Sprint 1
 
-Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](/2020-0/Sprint-1---Conhecendo-o-projeto).
+Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-1---Conhecendo-o-projeto).
 
 ## Sara
 
@@ -50,7 +50,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](/2020-0/
 
 # Sprint 2
 
-Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](/2020-0/Sprint-2---Dividas-T%C3%A9cnicas).
+Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-2---Dividas-T%C3%A9cnicas).
 
 ## Sara
 
@@ -100,7 +100,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](/2020-0/
 
 # Sprint 3
 
-Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](/2020-0/Sprint-3---Continuando-os-trabalhos).
+Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-3---Continuando-os-trabalhos).
 
 ## Sara
 
@@ -149,7 +149,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](/2020-0/
 
 # Sprint 4
 
-Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](/2020-0/Sprint-4---Continuando-os-Trabalhos-2.0).
+Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-4---Continuando-os-Trabalhos-2.0).
 
 ## Sara
 
@@ -198,7 +198,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](/2020-0/
 
 # Sprint 5
 
-Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](/2020-0/Sprint-5---Clean-Code-e-SOLID).
+Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-5---Clean-Code-e-SOLID).
 
 ## Sara
 

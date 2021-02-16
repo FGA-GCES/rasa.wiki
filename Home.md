@@ -1,12 +1,12 @@
 Wiki responsável pela documentação das sprints dos grupos da matéria [Gerência de Configuração e Evolução de Software](https://pt.wikiversity.org/wiki/Ger%C3%AAncia_de_Configura%C3%A7%C3%A3o_e_Evolu%C3%A7%C3%A3o_de_Software), da UnB/FGA.
 
-- [Semestre 2020/0](/2020-0/Resumo-2020-0)
+- [Semestre 2020/0](https://github.com/FGA-GCES/rasa/wiki/Resumo-2020-0)
 
 # Modelos de documento para Sprint e projeto
 
 Para a documentação das sprints durante a matéria podem ser usados os seguintes modelos:
-- [Modelo de documentação para sprint](/Modelos/Modelo-documento-de-sprint)
-- [Modelo de resumo das sprints](/Modelos/Modelo-resumo-das-sprints)
+- [Modelo de documentação para sprint](https://github.com/FGA-GCES/rasa/wiki/Modelo-documento-de-sprint)
+- [Modelo de resumo das sprints](https://github.com/FGA-GCES/rasa/wiki/Modelo-resumo-das-sprints)
 
 # Padrões de branch e commit
 
