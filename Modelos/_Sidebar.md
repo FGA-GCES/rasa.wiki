@@ -1,6 +1,8 @@
 - [Home](https://github.com/FGA-GCES/rasa/wiki/Home)
-- [**2020/0**](https://github.com/FGA-GCES/rasa/wiki/Resumo-2020-0)
-   - [Resumo das Sprints](https://github.com/FGA-GCES/rasa/wiki/Resumo-das-Sprints)
+- [**2020/1**](https://github.com/FGA-GCES/rasa/wiki/Resumo-2020-1)
+    - [Resumo das Sprints](https://github.com/FGA-GCES/rasa/wiki/Resumo-das-Sprints)
+- **2020/2**
+    - [Resumo das Sprints](https://github.com/FGA-GCES/rasa/wiki/2020-2---Resumo-das-Sprints)
 - [Modelos](https://github.com/FGA-GCES/rasa/wiki/Modelos)
     - [Modelo de documentação para sprint](https://github.com/FGA-GCES/rasa/wiki/Modelo-documento-de-sprint)
     - [Modelo de resumo das sprints](https://github.com/FGA-GCES/rasa/wiki/Modelo-resumo-das-sprints)
