@@ -1,2 +1,2 @@
-- [Modelo de documentação para sprint](https://github.com/FGA-GCES/rasa/wiki/Modelo-documento-de-sprint)
-- [Modelo de resumo das sprints](https://github.com/FGA-GCES/rasa/wiki/Modelo-resumo-das-sprints)
+- [Modelo de documentação para sprint](Modelo-documento-de-sprint)
+- [Modelo de resumo das sprints](Modelo-resumo-das-sprints)

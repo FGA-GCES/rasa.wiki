@@ -1,5 +1,5 @@
 # Sprint 1
-Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-1---Conhecendo-o-projeto).
+Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](Sprint-1---Conhecendo-o-projeto).
 
 | Integrante | Issue | Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|--|
@@ -16,7 +16,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 
 
 # Sprint 2
-Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-2---Dividas-T%C3%A9cnicas).
+Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](Sprint-2---Dividas-Técnicas).
 
 | Integrante | Issue | Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|--|
@@ -33,7 +33,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 
 
 # Sprint 3
-Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-3---Continuando-os-trabalhos).
+Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](Sprint-3---Continuando-os-trabalhos).
 
 | Integrante | Issue | Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|--|
@@ -49,7 +49,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 
 
 # Sprint 4
-Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-4---Continuando-os-Trabalhos-2.0).
+Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](Sprint-4---Continuando-os-Trabalhos-2.0).
 
 | Integrante | Issue | Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|--|
@@ -64,7 +64,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://
 | Letícia |[#301 - Add out of the box emoji handling](https://github.com/RasaHQ/rasa/issues/301) | Lucas |- | - | 0 | 0 |
 
 # Sprint 5
-Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](https://github.com/FGA-GCES/rasa/wiki/Sprint-5---Clean-Code-e-SOLID).
+Mais detalhes sobre as issues dessa sprint podem ser encontrados [aqui](Sprint-5---Clean-Code-e-SOLID).
 
 | Integrante | Issue | Pareamento | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|--|

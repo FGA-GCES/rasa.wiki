@@ -33,7 +33,7 @@
 | **O que foi feito** | Refatoração (Clean Code) da classe `Domain` |
 | **Problemas**       | - |
 | **Solução**         | - |   
-| **Descrição detalhada** | [Refatoração - Domain](https://github.com/FGA-GCES/rasa/wiki/Henrique---Refatora%C3%A7%C3%A3o-Domain) | 
+| **Descrição detalhada** | [Refatoração - Domain](Henrique---Refatoração-Domain) | 
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
@@ -42,7 +42,7 @@
 | **O que foi feito** | Refatoração (SOLID) da classe `Validator` |
 | **Problemas**       | - |
 | **Solução**         | - |   
-| **Descrição detalhada** | [Refatoração - Validator](https://github.com/FGA-GCES/rasa/wiki/Henrique---Refatora%C3%A7%C3%A3o-Validator) |
+| **Descrição detalhada** | [Refatoração - Validator](Henrique---Refatoração-Validator) |
 
 ## Lucas
 

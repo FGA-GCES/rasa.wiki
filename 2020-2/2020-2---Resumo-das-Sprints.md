@@ -1,5 +1,5 @@
 # Sprint 1
-Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```Sprint 1 - Iniciando os trabalhos```](https://github.com/FGA-GCES/rasa/wiki/2020-2-Sprint-1---Iniciando-os-trabalhos).
+Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```Sprint 1 - Iniciando os trabalhos```](2020-2-Sprint-1---Iniciando-os-trabalhos).
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
