@@ -27,11 +27,11 @@ A _branch_ referente a _issue_ [#4341 - Accept pathlib model path](https://githu
 
 ## Commits
 
-Assim como as _branches_, os _commits_ deve ser iniciados pelo ID da _issue_ ao qual se referem, seguido por um hífem e o texto desejado. Os verbos devem ser conjudados no infinitivo.
+Já os _commits_ devem ser finalizados pelo ID da _issue_ ao qual se referem, precedido por um hífen e o texto desejado. Os verbos devem ser conjugados no infinitivo.
 
 **Exemplo:**
 ```
-4341 - Fix issue problem
+Fix issue problem - #4341
 ```
 
 > Reforçando que esses padrões são sugestões para o decorrer dos semestres, sendo passíveis de alteração
