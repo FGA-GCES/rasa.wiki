@@ -4,6 +4,7 @@
 | :--------: | :----: | :-----------------------: | :---------------------------: |
 | 19/02/2021 |  0.1   | Documentação sprint 1 | [Iuri Severo](https://github.com/iurisevero) |
 | 24/02/2021 |  0.2   | Revisão sprint 1 | [Guilherme Mendes](https://github.com/guilherme-mendes), [Iuri Severo](https://github.com/iurisevero), [João Vitor Silva](https://github.com/joaoCeilandia), [Marcelo Araújo](https://github.com/santosm46) |
+| 25/02/2021 |  0.3   | Adicionando contribuição | [Joao Pedro Gomes](https://github.com/jppgomes) |
 
 **Data**: 18 de Fevereiro de 2021
 
@@ -36,6 +37,7 @@ Nessa sprint foi realizado um Dojo sobre o rasa com o Temporim e foram definidas
 | [#5956](https://github.com/RasaHQ/rasa/issues/5956) | Guilherme Mendes, Iuri Severo e Marcelo Araújo | 0 |
 | [#5657](https://github.com/RasaHQ/rasa/issues/5657) | Érico Bandeira e João Pedro | 0 |
 | [#7462](https://github.com/RasaHQ/rasa/issues/7462) | João Vitor e Rafael Teodósio | 0 |
+| [#7247](https://github.com/RasaHQ/rasa/issues/7247) | Joao Pedro Gomes e Erico bandeira| 0 |
 
 <!-- Se houver débito técnico ele deverá ser incluso na tabela de Sprint Backlog e a coluna de Débito Técnico deverá ser alterada para "1" (true) -->
 
@@ -62,12 +64,12 @@ Nessa sprint foi realizado um Dojo sobre o rasa com o Temporim e foram definidas
 | **Problemas**       | Não tivemos resposta por parte dos mantenedores |  
 | **Solução**         | - |
 
-### NomeDoParticipante2 e NomeDoParticipante3
+### João Pedro Gomes Cabral e Erico bandeira
 
 |  Atividade  |  Descrição |   
 |-------------|------------|
-| **Issue**           | |   
-| **Pull Request**    | |   
-| **O que foi feito** | |   
-| **Problemas**       | |  
-| **Solução**         | |
+| **Issue**           | [#7247](https://github.com/RasaHQ/rasa/issues/7247) |   
+| **Pull Request**    | Aguardando resposta do mantenedor |   
+| **O que foi feito** | Foi verificado um Pull-request ja aberto por alunos da Unb, onde foi dado continuidade a uma implementação que outro desenvolvedor fez, foi verificado também que a implementação havia furos e redundâncias, além de não possuir teste unitário. Foi corrigido as possiveis redundâncias e feito os testes unitários.|   
+| **Problemas**       | Aguardando resposta do mantenedor |  
+| **Solução**         | Foi corrigido as possiveis redundâncias e feito os testes unitários. |
