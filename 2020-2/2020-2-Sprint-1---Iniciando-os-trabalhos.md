@@ -60,9 +60,9 @@ Nessa sprint foi realizado um Dojo sobre o rasa com o Temporim e foram definidas
 |-------------|------------|
 | **Issue**           | [#7462](https://github.com/RasaHQ/rasa/issues/7462) |   
 | **Pull Request**    | [#15](https://github.com/FGA-GCES/rasa/pull/15) |   
-| **O que foi feito** | Foi adicionada um código para contar o número de ocorrências da string "interactive_story" |   
-| **Problemas**       | Não tivemos resposta por parte dos mantenedores |  
-| **Solução**         | - |
+| **O que foi feito** | Foi adicionado uma funcionalidade para a leitura do arquivo e contar o número de ocorrências da string "interactive_story" corrigindo o bug citado na Issue. |   
+| **Problemas**       | Não tivemos resposta por parte dos mantenedores à respeito da relevância do problema |  
+| **Solução**         | O bug citado na Issue [#7462](https://github.com/RasaHQ/rasa/issues/7462) foi resolvido. |
 
 ### João Pedro Gomes Cabral e Erico bandeira
 
