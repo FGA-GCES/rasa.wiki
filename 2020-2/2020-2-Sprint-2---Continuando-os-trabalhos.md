@@ -29,7 +29,7 @@
 | ------------------- | ---------------- | -------------- |
 | [#6759](https://github.com/RasaHQ/rasa/issues/6759) | Iuri Severo e João Pedro | 0 |
 | [#3153](https://github.com/RasaHQ/rasa/issues/3153) | Guilherme Mendes e João Vitor | 0 |
-| [#7705](https://github.com/RasaHQ/rasa/issues/7705) | Marcelo Araújo, Érico Bandeira e Rafael Teodósio | 0 |
+| [#8069](https://github.com/RasaHQ/rasa/issues/8069) | Marcelo Araújo, Érico Bandeira e Rafael Teodósio | 0 |
 
 <!-- Se houver débito técnico ele deverá ser incluso na tabela de Sprint Backlog e a coluna de Débito Técnico deverá ser alterada para "1" (true) -->
 
