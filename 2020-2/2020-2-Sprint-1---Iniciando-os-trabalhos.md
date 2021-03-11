@@ -5,6 +5,7 @@
 | 19/02/2021 |  0.1   | Documentação sprint 1 | [Iuri Severo](https://github.com/iurisevero) |
 | 24/02/2021 |  0.2   | Revisão sprint 1 | [Guilherme Mendes](https://github.com/guilherme-mendes), [Iuri Severo](https://github.com/iurisevero), [João Vitor Silva](https://github.com/joaoCeilandia), [Marcelo Araújo](https://github.com/santosm46) |
 | 25/02/2021 |  0.3   | Adicionando contribuição | [Joao Pedro Gomes](https://github.com/jppgomes) |
+| 11/03/2021 |  0.4   | Atualização do pull request da issue #5956 | [Iuri Severo](https://github.com/iurisevero) |
 
 **Data**: 18 de Fevereiro de 2021
 
