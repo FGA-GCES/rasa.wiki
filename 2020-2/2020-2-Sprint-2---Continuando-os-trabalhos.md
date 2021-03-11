@@ -18,6 +18,7 @@
 * Marcelo Araújo
 * João Vitor Silva
 * Guilherme Mendes Pereira
+* Rafael Teodósio
 
 ## Planning
 
@@ -34,8 +35,8 @@
 | [#5956](https://github.com/RasaHQ/rasa/issues/5956) | Iuri Severo | 1 |
 | [#7462](https://github.com/RasaHQ/rasa/issues/7462) | Rafael Teodosio e João Vitor | 1 |
 | [#6759](https://github.com/RasaHQ/rasa/issues/6759) | Iuri Severo e João Pedro | 0 |
-| [#3153](https://github.com/RasaHQ/rasa/issues/3153) [#7477](https://github.com/RasaHQ/rasa/issues/7477) | Guilherme Mendes e João Vitor | 0 |
-| [#8069](https://github.com/RasaHQ/rasa/issues/8069) [#8113](https://github.com/RasaHQ/rasa/issues/8113) [#7912](https://github.com/RasaHQ/rasa/issues/7912) | Marcelo Araújo, Érico Bandeira e Rafael Teodósio | 0 |
+| [#3153](https://github.com/RasaHQ/rasa/issues/3153)<br/>[#7477](https://github.com/RasaHQ/rasa/issues/7477) | Guilherme Mendes e João Vitor | 0 |
+| [#8069](https://github.com/RasaHQ/rasa/issues/8069)<br/>[#8113](https://github.com/RasaHQ/rasa/issues/8113)<br/>[#7912](https://github.com/RasaHQ/rasa/issues/7912) | Marcelo Araújo, Érico Bandeira e Rafael Teodósio | 0 |
 
 <!-- Se houver débito técnico ele deverá ser incluso na tabela de Sprint Backlog e a coluna de Débito Técnico deverá ser alterada para "1" (true) -->
 
