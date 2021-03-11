@@ -32,6 +32,7 @@
 | Descrição da Tarefa | Responsável(eis) | Débito Técnico |
 | ------------------- | ---------------- | -------------- |
 | [#5956](https://github.com/RasaHQ/rasa/issues/5956) | Iuri Severo | 1 |
+| [#7462](https://github.com/RasaHQ/rasa/issues/7462) | Rafael Teodosio e João Vitor | 1 |
 | [#6759](https://github.com/RasaHQ/rasa/issues/6759) | Iuri Severo e João Pedro | 0 |
 | [#3153](https://github.com/RasaHQ/rasa/issues/3153) [#7477](https://github.com/RasaHQ/rasa/issues/7477) | Guilherme Mendes e João Vitor | 0 |
 | [#8069](https://github.com/RasaHQ/rasa/issues/8069) [#8113](https://github.com/RasaHQ/rasa/issues/8113) [#7912](https://github.com/RasaHQ/rasa/issues/7912) | Marcelo Araújo, Érico Bandeira e Rafael Teodósio | 0 |
@@ -48,6 +49,16 @@
 | **Issue**           | [#6759](https://github.com/RasaHQ/rasa/issues/6759) |   
 | **Pull Request**    | [#7013](https://github.com/RasaHQ/rasa/pull/7013)  |   
 | **O que foi feito** | Atualização do pull request com a main. Melhoria do código implementado. Funcao para apresentar dados do telemetry no rasa init |   
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+### Rafael Teodosio e João Vitor
+
+|  Atividade  |  Descrição |   
+|-------------|------------|
+| **Issue**           | [#7462](https://github.com/RasaHQ/rasa/issues/7462) |   
+| **Pull Request**    | [#8086](https://github.com/RasaHQ/rasa/pull/8086)  |   
+| **O que foi feito** | Foi realizadas as mudanças requisitadas pelo revisor do pull request |   
 | **Problemas**       | - |  
 | **Solução**         | - |
 
