@@ -74,8 +74,8 @@
 
 |  Atividade  |  Descrição |   
 |-------------|------------|
-| **Issue**           | [#8069](https://github.com/RasaHQ/rasa/issues/8113) |   
-| **Pull Request**    | [#8120](https://github.com/RasaHQ/rasa/pull/8169) |   
+| **Issue**           | [#8113](https://github.com/RasaHQ/rasa/issues/8113) |   
+| **Pull Request**    | [#8169](https://github.com/RasaHQ/rasa/pull/8169) |   
 | **O que foi feito** | Refatorar funções `setState` do arquivo `prototyper.jsx` para eliminar dependências.|   
 | **Problemas**       | - |  
 | **Solução**         | - |
