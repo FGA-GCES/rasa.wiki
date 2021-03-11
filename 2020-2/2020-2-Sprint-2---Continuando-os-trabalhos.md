@@ -4,6 +4,7 @@
 | :--------: | :----: | :-----------------------: | :---------------------------: |
 | 02/03/2021 |  0.1   | Planejamento sprint 2 | [Iuri Severo](https://github.com/iurisevero) |
 | 11/03/2021 |  0.2   | Review do pareamento | [Iuri Severo](https://github.com/iurisevero) e [Joao Pedro Gomes](https://github.com/jppgomes) |
+| 11/03/2021 |  0.3   | Review do pareamento | [Guilherme Mendes](https://github.com/guilherme-mendes) e [João Vitor Silva](https://github.com/joaoCeilandia) |
 
 **Data**: 02 de Março de 2021
 
@@ -14,6 +15,8 @@
 * Iuri Severo
 * João Pedro Gomes
 * Marcelo Araújo
+* João Vitor Silva
+* Guilherme Mendes Pereira
 
 ## Planning
 
@@ -28,7 +31,7 @@
 | Descrição da Tarefa | Responsável(eis) | Débito Técnico |
 | ------------------- | ---------------- | -------------- |
 | [#6759](https://github.com/RasaHQ/rasa/issues/6759) | Iuri Severo e João Pedro | 0 |
-| [#3153](https://github.com/RasaHQ/rasa/issues/3153) | Guilherme Mendes e João Vitor | 0 |
+| [#3153](https://github.com/RasaHQ/rasa/issues/3153) [#7477](https://github.com/RasaHQ/rasa/issues/7477) | Guilherme Mendes e João Vitor | 0 |
 | [#8069](https://github.com/RasaHQ/rasa/issues/8069) | Marcelo Araújo, Érico Bandeira e Rafael Teodósio | 0 |
 
 <!-- Se houver débito técnico ele deverá ser incluso na tabela de Sprint Backlog e a coluna de Débito Técnico deverá ser alterada para "1" (true) -->
@@ -43,5 +46,15 @@
 | **Issue**           | [#6759](https://github.com/RasaHQ/rasa/issues/6759) |   
 | **Pull Request**    | [#7013](https://github.com/RasaHQ/rasa/pull/7013)  |   
 | **O que foi feito** | Atualização do pull request com a main. Melhoria do código implementado. Funcao para apresentar dados do telemetry no rasa init |   
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+### Guilherme Mendes e João Vitor
+
+|  Atividade  |  Descrição |   
+|-------------|------------|
+| **Issue**           | [#7477](https://github.com/RasaHQ/rasa/issues/7477) |   
+| **Pull Request**    | [#8184](https://github.com/RasaHQ/rasa/pull/8184) |   
+| **O que foi feito** | Incluir a versão de código aberto do Rasa instalada visivelmente para o usuário. Ter essas informações expostas será útil para usuários que usam o recurso de treinamento incremental .|   
 | **Problemas**       | - |  
 | **Solução**         | - |
