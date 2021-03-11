@@ -49,7 +49,7 @@ Nessa sprint foi realizado um Dojo sobre o rasa com o Temporim e foram definidas
 |  Atividade  |  Descrição |   
 |-------------|------------|
 | **Issue**           | [#5956](https://github.com/RasaHQ/rasa/issues/5956) |   
-| **Pull Request**    | [#17](https://github.com/FGA-GCES/rasa/pull/17)  |   
+| **Pull Request**    | [#8168](https://github.com/RasaHQ/rasa/pull/8168)  |   
 | **O que foi feito** | Entramos em contato com o mantenedor, reproduzimos o erro apontado na issue, identificamos o possível problema e adicionamos um verificação no treinamento das loockup tables para levantar o warning quando necessário. |   
 | **Problemas**       | Não tivemos resposta por parte do mantenedor, devido a isso ficamos sem saber se a issue ainda é válida ou não e se nossa solução está correta |  
 | **Solução**         | Revisamos o código entre o pareamento, para ver se fazia sentido e pedimos para o Temporim também revisá-lo |

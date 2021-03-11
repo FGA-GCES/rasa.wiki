@@ -3,6 +3,7 @@
 |    Data    | Versão |         Descrição         |           Autor(es)           |
 | :--------: | :----: | :-----------------------: | :---------------------------: |
 | 02/03/2021 |  0.1   | Planejamento sprint 2 | [Iuri Severo](https://github.com/iurisevero) |
+| 11/03/2021 |  0.2   | Review do pareamento | [Iuri Severo](https://github.com/iurisevero) e [Joao Pedro Gomes](https://github.com/jppgomes) |
 
 **Data**: 02 de Março de 2021
 
@@ -34,3 +35,13 @@
 
 <!-- Após o fim da sprint preencher o review -->
 ## Review
+
+### Iuri Severo e João Pedro Gomes
+
+|  Atividade  |  Descrição |   
+|-------------|------------|
+| **Issue**           | [#6759](https://github.com/RasaHQ/rasa/issues/6759) |   
+| **Pull Request**    | [#7013](https://github.com/RasaHQ/rasa/pull/7013)  |   
+| **O que foi feito** | Atualização do pull request com a main. Melhoria do código implementado. Funcao para apresentar dados do telemetry no rasa init |   
+| **Problemas**       | - |  
+| **Solução**         | - |
