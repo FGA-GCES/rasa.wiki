@@ -55,6 +55,6 @@
 |-------------|------------|
 | **Issue**           | [#7477](https://github.com/RasaHQ/rasa/issues/7477) |   
 | **Pull Request**    | [#8184](https://github.com/RasaHQ/rasa/pull/8184) |   
-| **O que foi feito** | Incluir a versão de código aberto do Rasa instalada visivelmente para o usuário. Ter essas informações expostas será útil para usuários que usam o recurso de treinamento incremental .|   
+| **O que foi feito** | Incluir a menor versão do Rasa compatível para treinamento incremental no comando --version. Ter essas informações expostas será útil para usuários que usam o recurso de treinamento incremental .|   
 | **Problemas**       | - |  
 | **Solução**         | - |
