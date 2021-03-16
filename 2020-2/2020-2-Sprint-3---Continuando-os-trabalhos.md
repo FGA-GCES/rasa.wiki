@@ -3,7 +3,7 @@
 |    Data    | Versão |         Descrição         |           Autor(es)           |
 | :--------: | :----: | :-----------------------: | :---------------------------: |
 | 11/03/2021 |  0.1   | Planejamento sprint 3     |             Grupo             |
-| 16/03/2021 |  0.2   | Adição dos pareamento e issues já definidas     |             Grupo             |
+| 16/03/2021 |  0.2   | Adição dos pareamento e issues já definidas     | [Iuri Severo](https://github.com/iurisevero) |
 
 **Data**: 11 de Março de 2021
 
