@@ -1,0 +1,38 @@
+# Documentação da Sprint 3
+
+|    Data    | Versão |         Descrição         |           Autor(es)           |
+| :--------: | :----: | :-----------------------: | :---------------------------: |
+| 11/03/2021 |  0.1   | Planejamento sprint 3     |             Grupo             |
+| 16/03/2021 |  0.2   | Adição dos pareamento e issues já definidas     |             Grupo             |
+
+**Data**: 11 de Março de 2021
+
+**Participantes**: 
+* Érico Bandeira
+* Guilherme Mendes
+* Iuri Severo
+* João Vitor Silva
+* João Pedro Gomes
+* Marcelo Araújo
+* Rafael Teodósio
+
+## Planning
+
+### Duração
+
+| Duração |   Início   |     Fim    |
+| ------- | ---------- | ---------- |
+| 14 dias | 11/03/2021 | 25/03/2021 |
+
+### Sprint Backlog
+
+| Descrição da Tarefa | Responsável(eis) | Débito Técnico |
+| ------------------- | ---------------- | -------------- |
+|  | João Pedro, João Vitor e Marcelo Araújo | 0 |
+| [#8143](https://github.com/RasaHQ/rasa/issues/8143) | Érico Bandeira e Iuri Severo | 0 |
+|  | Guilherme Mendes e Rafael Teodósio | 0 |
+
+<!-- Se houver débito técnico ele deverá ser incluso na tabela de Sprint Backlog e a coluna de Débito Técnico deverá ser alterada para "1" (true) -->
+
+<!-- Após o fim da sprint preencher o review -->
+## Review

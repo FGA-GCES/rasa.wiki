@@ -5,4 +5,5 @@
     - [Resumo das Sprints](2020-2---Resumo-das-Sprints)
     - [Sprint 1 - Iniciando os trabalhos](2020-2-Sprint-1---Iniciando-os-trabalhos)
     - [Sprint 2 - Continuando os trabalhos](2020-2-Sprint-2---Continuando-os-trabalhos)
+    - [Sprint 3 - Continuando os trabalhos](2020-2-Sprint-3---Continuando-os-trabalhos)
 - [Modelos](Modelos)

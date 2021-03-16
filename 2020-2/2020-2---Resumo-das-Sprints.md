@@ -12,8 +12,17 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| Guilherme Mendes e João Vitor | [#7477](https://github.com/RasaHQ/rasa/issues/7477) | [#8184](https://github.com/RasaHQ/rasa/pull/8184) | Não (sem retorno da equipe) | Guilherme Mendes: 0<br/>João Vitor: 0 | 1 |
+| Guilherme Mendes e João Vitor | [#7477](https://github.com/RasaHQ/rasa/issues/7477) | [#8184](https://github.com/RasaHQ/rasa/pull/8184) | Sim | Guilherme Mendes: 0<br/>João Vitor: 0 | 1 |
 | Iuri Severo e João Pedro Gomes | [#6759](https://github.com/RasaHQ/rasa/issues/6759) | [#7013](https://github.com/RasaHQ/rasa/pull/7013) | Não (sem retorno da equipe) | Iuri Severo: 0<br/>João Pedro: 0 | 2 |
 | Marcelo Araújo, Érico Bandeira e Rafael Teodósio	 | [#8069](https://github.com/RasaHQ/rasa/issues/8069) | [#8120](https://github.com/RasaHQ/rasa/pull/8120) | Não (sem retorno da equipe) | Marcelo Araújo: 0<br/>Rafael Teodósio: 0<br/>Érico Bandeira: 0 | 1 |
 | Marcelo Araújo, Érico Bandeira e Rafael Teodósio	 | [#8113](https://github.com/RasaHQ/rasa/issues/8113) | [#8169](https://github.com/RasaHQ/rasa/pull/8169) | Não (sem retorno da equipe) | Marcelo Araújo: 1<br/>Rafael Teodósio: 0<br/>Érico Bandeira: 0 | 1 |
 | Marcelo Araújo, Érico Bandeira e Rafael Teodósio	 | [#7912](https://github.com/RasaHQ/rasa/issues/7912) | - | - | Marcelo Araújo: 0<br/>Rafael Teodósio: 0<br/>Érico Bandeira: 0 | 0 |
+
+# Sprint 3
+Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```Sprint 3 - Continuando os trabalhos```](2020-2-Sprint-3---Continuando-os-trabalhos).
+
+| Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+| Érico Bandeira e Iuri Severo |  |  |  | Érico Bandeira: 0<br/>Iuri Severo: 0 | 0 |
+| Guilherme Mendes e Rafael Teodósio |  |  |  | Guilherme Mendes: 0<br/>Rafael Teodósio: 0 | 0 |
+| João Pedro, João Vitor e Marcelo Araújo	 |  |  |  | João Pedro: 0<br/>, João Vitor: 0<br/>Marcelo Araújo: 0 | 0 |
