@@ -29,10 +29,20 @@
 | Descrição da Tarefa | Responsável(eis) | Débito Técnico |
 | ------------------- | ---------------- | -------------- |
 |  | João Pedro, João Vitor e Marcelo Araújo | 0 |
-| [#8143](https://github.com/RasaHQ/rasa/issues/8143) | Érico Bandeira e Iuri Severo | 0 |
+| [#8211](https://github.com/RasaHQ/rasa/issues/8211) | Érico Bandeira e Iuri Severo | 0 |
 |  | Guilherme Mendes e Rafael Teodósio | 0 |
 
 <!-- Se houver débito técnico ele deverá ser incluso na tabela de Sprint Backlog e a coluna de Débito Técnico deverá ser alterada para "1" (true) -->
 
 <!-- Após o fim da sprint preencher o review -->
 ## Review
+
+### Érico Bandeira e Iuri Severo
+
+|  Atividade  |  Descrição |   
+|-------------|------------|
+| **Issue**           | [#8211](https://github.com/RasaHQ/rasa/issues/8211) |   
+| **Pull Request**    | [#8263](https://github.com/RasaHQ/rasa/pull/8263)  |   
+| **O que foi feito** | Corrigido o Task.all_tasks() warning nos testes do CI  |   
+| **Problemas**       | - |  
+| **Solução**         | - |

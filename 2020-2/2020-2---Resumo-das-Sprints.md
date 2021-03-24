@@ -23,6 +23,6 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| Érico Bandeira e Iuri Severo |  |  |  | Érico Bandeira: 0<br/>Iuri Severo: 0 | 0 |
+| Érico Bandeira e Iuri Severo | [#8211](https://github.com/RasaHQ/rasa/issues/8211) | [#8263](https://github.com/RasaHQ/rasa/pull/8263) | Não. Ainda não foi revisado | Érico Bandeira: 0<br/>Iuri Severo: 1 | 3 |
 | Guilherme Mendes e Rafael Teodósio |  |  |  | Guilherme Mendes: 0<br/>Rafael Teodósio: 0 | 0 |
 | João Pedro, João Vitor e Marcelo Araújo	 |  |  |  | João Pedro: 0<br/>, João Vitor: 0<br/>Marcelo Araújo: 0 | 0 |
