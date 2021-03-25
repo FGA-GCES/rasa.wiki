@@ -67,3 +67,13 @@
 | **O que foi feito** | Foi demonstrado interesse na resolução na issue, iniciado o desenvolvimento do problema porém a issue foi solucionada por outro contribuidor. E a issue [#8229](https://github.com/RasaHQ/rasa/issues/8229) ficou de dívida técnica. |   
 | **Problemas**       | Horário disponível para o paremanto e na seleção de uma nova issue. |  
 | **Solução**         | - |
+
+### João Vitor e Rafael Teodósio
+
+|  Atividade  |  Descrição |   
+|-------------|------------|
+| **Issue**           | [#5917](https://github.com/RasaHQ/rasa/issues/5917) |   
+| **Pull Request**    |   |   
+| **O que foi feito** | Identificado o problema e reproduzindo o mesmo   |   
+| **Problemas**       | Falta de tempo para analisar e identificar uma solução |  
+| **Solução**         | - |
