@@ -4,6 +4,7 @@
 | :--------: | :----: | :-----------------------: | :---------------------------: |
 | 11/03/2021 |  0.1   | Planejamento sprint 3     |             Grupo             |
 | 16/03/2021 |  0.2   | Adição dos pareamento e issues já definidas     | [Iuri Severo](https://github.com/iurisevero) |
+| 16/03/2021 |  0.3   | Adição de pareamento e issues resolvidas     | [João Vitor](https://github.com/joaoCeilandia) |
 
 **Data**: 11 de Março de 2021
 
@@ -28,7 +29,7 @@
 
 | Descrição da Tarefa | Responsável(eis) | Débito Técnico |
 | ------------------- | ---------------- | -------------- |
-|  | João Pedro, João Vitor e Marcelo Araújo | 0 |
+| [#5786](https://github.com/RasaHQ/rasa/issues/5786) | João Pedro, João Vitor e Marcelo Araújo | 0 |
 | [#8211](https://github.com/RasaHQ/rasa/issues/8211) | Érico Bandeira e Iuri Severo | 0 |
 |  | Guilherme Mendes e Rafael Teodósio | 0 |
 
