@@ -31,7 +31,7 @@
 | ------------------- | ---------------- | -------------- |
 | [#5786](https://github.com/RasaHQ/rasa/issues/5786) | João Pedro, João Vitor e Marcelo Araújo | 0 |
 | [#8211](https://github.com/RasaHQ/rasa/issues/8211) | Érico Bandeira e Iuri Severo | 0 |
-| [#7705](https://github.com/RasaHQ/rasa/issues/7705) | Guilherme Mendes e Rafael Teodósio | 0 |
+| [#7705](https://github.com/RasaHQ/rasa/issues/7705) e [#8229](https://github.com/RasaHQ/rasa/issues/8229) | Guilherme Mendes e Rafael Teodósio | 1 |
 
 <!-- Se houver débito técnico ele deverá ser incluso na tabela de Sprint Backlog e a coluna de Débito Técnico deverá ser alterada para "1" (true) -->
 
@@ -62,8 +62,8 @@
 
 |  Atividade  |  Descrição |   
 |-------------|------------|
-| **Issue**           | [#7705](https://github.com/RasaHQ/rasa/issues/7705) |   
+| **Issue**           | [#7705](https://github.com/RasaHQ/rasa/issues/7705) e [#8229](https://github.com/RasaHQ/rasa/issues/8229) |   
 | **Pull Request**    | - |   
-| **O que foi feito** | Foi demonstrado interesse na resolução na issue, iniciado o desenvolvimento do problema porém a issue foi solucionada por outro contribuidor. |   
+| **O que foi feito** | Foi demonstrado interesse na resolução na issue, iniciado o desenvolvimento do problema porém a issue foi solucionada por outro contribuidor. E a issue [#8229](https://github.com/RasaHQ/rasa/issues/8229) ficou de dívida técnica. |   
 | **Problemas**       | Horário disponível para o paremanto e na seleção de uma nova issue. |  
 | **Solução**         | - |
