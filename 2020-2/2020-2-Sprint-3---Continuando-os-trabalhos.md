@@ -30,7 +30,7 @@
 | Descrição da Tarefa | Responsável(eis) | Débito Técnico |
 | ------------------- | ---------------- | -------------- |
 | [#5786](https://github.com/RasaHQ/rasa/issues/5786) | João Pedro, João Vitor e Marcelo Araújo | 0 |
-| [#8211](https://github.com/RasaHQ/rasa/issues/8211) | Érico Bandeira e Iuri Severo | 0 |
+| [#8211](https://github.com/RasaHQ/rasa/issues/8211) e [#8143](https://github.com/RasaHQ/rasa/issues/8143) | Érico Bandeira e Iuri Severo | 0 |
 | [#7705](https://github.com/RasaHQ/rasa/issues/7705) e [#8229](https://github.com/RasaHQ/rasa/issues/8229) | Guilherme Mendes e Rafael Teodósio | 1 |
 
 <!-- Se houver débito técnico ele deverá ser incluso na tabela de Sprint Backlog e a coluna de Débito Técnico deverá ser alterada para "1" (true) -->
@@ -39,6 +39,14 @@
 ## Review
 
 ### Érico Bandeira e Iuri Severo
+
+|  Atividade  |  Descrição |   
+|-------------|------------|
+| **Issue**           | [#8143](https://github.com/RasaHQ/rasa/issues/8143) |   
+| **Pull Request**    | -  |   
+| **O que foi feito** | Após realizar os testes pedidos na issue, foi notado que o problema já havia sido solucionado. Informamos os mantenedores sobre isso e a issue foi fechada  |   
+| **Problemas**       | - |  
+| **Solução**         | - |
 
 |  Atividade  |  Descrição |   
 |-------------|------------|
