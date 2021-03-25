@@ -46,3 +46,13 @@
 | **O que foi feito** | Corrigido o Task.all_tasks() warning nos testes do CI  |   
 | **Problemas**       | - |  
 | **Solução**         | - |
+
+### João Pedro, João Vitor e Marcelo Araújo
+
+|  Atividade  |  Descrição |   
+|-------------|------------|
+| **Issue**           | [#5786](https://github.com/RasaHQ/rasa/issues/5786) |   
+| **Pull Request**    | [#8292](https://github.com/RasaHQ/rasa/pull/8292)  |   
+| **O que foi feito** | Corrigido bug que fazia um parâmetro não ser inserido em uma Featurizer criada   |   
+| **Problemas**       | - |  
+| **Solução**         | - |
