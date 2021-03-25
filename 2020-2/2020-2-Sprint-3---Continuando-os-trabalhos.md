@@ -47,7 +47,7 @@
 | **Problemas**       | - |  
 | **Solução**         | - |
 
-### João Pedro, João Vitor e Marcelo Araújo
+### João Pedro, João Vitor, Marcelo Araújo e Rafael Teodósio
 
 |  Atividade  |  Descrição |   
 |-------------|------------|
