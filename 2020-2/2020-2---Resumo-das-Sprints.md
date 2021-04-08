@@ -35,7 +35,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 |--|--|--|--|--|--|
 | Iuri Severo | [#8146](https://github.com/RasaHQ/rasa/issues/8146) | - | - | Iuri Severo: 4 | - |
 | Iuri Severo | [#8144](https://github.com/RasaHQ/rasa/issues/8144) | [#8373](https://github.com/RasaHQ/rasa/pull/8373) | Não | Iuri Severo: 1 | - |
-| Guilherme Mendes | [#8229](https://github.com/RasaHQ/rasa/issues/8229) | [#8402](https://github.com/RasaHQ/rasa/pull/8402) | - | Guilherme Mendes: 1 | - |
+| Guilherme Mendes | [#8229](https://github.com/RasaHQ/rasa/issues/8229) | [#8402](https://github.com/RasaHQ/rasa/pull/8402) | - | Guilherme Mendes: 3 | - |
 |João Vitor e Rafael Teodosio	 | [#5917](https://github.com/RasaHQ/rasa/issues/5917) |  | Não | João Vitor: 0<br/>Rafael Teodosio: 0 | 0 |
 |João Vitor	 | [#7005](https://github.com/RasaHQ/rasa/issues/7005) | [#8358](https://github.com/RasaHQ/rasa/pull/8358) | Não | João Vitor: 2 | 0 |
 |João Pedro e Érico Bandeira	 | [#8288](https://github.com/RasaHQ/rasa/issues/8288) | [#8392](https://github.com/RasaHQ/rasa/pull/8392) | Não | João Pedro: 0<br/>Érico Bandeira: 0  | 1 |
