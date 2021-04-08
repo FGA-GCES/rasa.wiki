@@ -23,8 +23,8 @@
 | ------------------- | ---------------- | -------------- |
 | [#8146](https://github.com/RasaHQ/rasa/issues/8146) e [#8144](https://github.com/RasaHQ/rasa/issues/8144) | Iuri Severo | 0 |
 | [#8229](https://github.com/RasaHQ/rasa/issues/8229) | Guilherme Mendes | 0 |
-| [#8229](https://github.com/RasaHQ/rasa/issues/8229) | Guilherme Mendes | 0 |
-| [#8229](https://github.com/RasaHQ/rasa/issues/8229) | Guilherme Mendes | 0 |
+| [#7005](https://github.com/RasaHQ/rasa/issues/7005) | João Vitor | 0 |
+
 
 <!-- Se houver débito técnico ele deverá ser incluso na tabela de Sprint Backlog e a coluna de Débito Técnico deverá ser alterada para "1" (true) -->
 
