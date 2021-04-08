@@ -27,3 +27,11 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 | Guilherme Mendes e Rafael Teodósio |  |  |  | Guilherme Mendes: 0<br/>Rafael Teodósio: 0 | 0 |
 | João Pedro, João Vitor e Marcelo Araújo	 | [#5786](https://github.com/RasaHQ/rasa/issues/5786) | [#8292](https://github.com/RasaHQ/rasa/pull/8292) | Não. Já foi aceito, apenas aguardando ser merjado | João Pedro: 0<br/>, João Vitor: 2<br/>Marcelo Araújo: 0 | 1 |
 |João Vitor e Rafael Teodosio	 | [#5917](https://github.com/RasaHQ/rasa/issues/5917) |  | Não | João Vitor: 0<br/>Rafael Teodosio: 0 | 0 |
+
+# Sprint 4
+Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```Sprint 4 - Continuando os trabalhos```](2020-2-Sprint-4---Continuando-os-trabalhos).
+
+| Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+| Iuri Severo | [#8146](https://github.com/RasaHQ/rasa/issues/8146) | - | - | Iuri Severo: 4 | - |
+| Iuri Severo | [#8144](https://github.com/RasaHQ/rasa/issues/8144) | [#8373](https://github.com/RasaHQ/rasa/pull/8373) | Não | Iuri Severo: 1 | - |
