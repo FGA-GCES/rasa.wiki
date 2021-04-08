@@ -52,7 +52,7 @@
 |  Atividade  |  Descrição |   
 |-------------|------------|
 | **Issue**           | [#8229](https://github.com/RasaHQ/rasa/issues/8229) |   
-| **Pull Request**    | -  |   
+| **Pull Request**    | [#8402](https://github.com/RasaHQ/rasa/pull/8402)  |   
 | **O que foi feito** | Alteração da url model de ConveRTFeaturizer do modelo polyai descontinuado. |   
 | **Problemas**       | - |  
 | **Solução**         | Encontrar o modelo hospedado pela comunidade para substituir o modelo descontinuado que causa interrupções de alguns assistentes na produção.|
