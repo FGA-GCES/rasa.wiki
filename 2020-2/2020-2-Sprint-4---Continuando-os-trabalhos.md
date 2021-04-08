@@ -1,4 +1,4 @@
-# Documentação da Sprint 3
+# Documentação da Sprint 4
 
 |    Data    | Versão |         Descrição         |           Autor(es)           |
 | :--------: | :----: | :-----------------------: | :---------------------------: |
