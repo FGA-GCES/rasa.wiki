@@ -86,6 +86,6 @@
 |-------------|------------|
 | **Issue**           | [#8288](https://github.com/RasaHQ/rasa/issues/8288) |   
 | **Pull Request**    |  [#8392](https://github.com/RasaHQ/rasa/pull/8392) |   
-| **O que foi feito** | Alteração de "&quot ;" para as aspas duplas  |   
-| **Problemas**       | Na documentação aparecia "&quot ;" no local das aspas |  
+| **O que foi feito** | Alteração de "`&quot;`" para as aspas duplas  |   
+| **Problemas**       | Na documentação aparecia "`&quot;`" no local das aspas |  
 | **Solução**         | - |
