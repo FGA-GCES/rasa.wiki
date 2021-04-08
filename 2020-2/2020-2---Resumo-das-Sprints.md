@@ -35,3 +35,4 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 |--|--|--|--|--|--|
 | Iuri Severo | [#8146](https://github.com/RasaHQ/rasa/issues/8146) | - | - | Iuri Severo: 4 | - |
 | Iuri Severo | [#8144](https://github.com/RasaHQ/rasa/issues/8144) | [#8373](https://github.com/RasaHQ/rasa/pull/8373) | Não | Iuri Severo: 1 | - |
+| Guilherme Mendes | [#8229](https://github.com/RasaHQ/rasa/issues/8229) | [#8402](https://github.com/RasaHQ/rasa/pull/8402) | - | Guilherme Mendes: 1 | - |
