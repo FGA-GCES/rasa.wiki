@@ -4,13 +4,13 @@
 
 Para definição de quais códigos do Rasa seriam refatorados foi utilizado o [CodeClimate](https://codeclimate.com/), ferramenta de análise de qualidade de código. A análise foi feita em cima do fork [FGA-GCES/rasa](https://github.com/FGA-GCES/rasa), que estava atualizado no momento que os dados foram levantados, e apresentou o seguinte resultado:
 
-![Análise FGA-GCES/rasa](images/CodeClimate-FGA-GCES-Rasa-Analysis.png)
+![Análise FGA-GCES/rasa](/images/CodeClimate-FGA-GCES-Rasa-Analysis.png)
 
 A partir dos mau cheiros detectados, foram selecionados dois arquivos: o ```rasa/tests/nlu/featurizers/test_featurizer_py``` e o ```rasa/nlu/extractors/extractor_py```. As análises desses arquivos podem ser acessados nos seguintes links:
 * Test Featurizer
-    * [Resultado geral](files/codeclimate_com_github_FGA_GCES_rasa_tests_nlu_featurizers_test_featurizer_py.pdf) 
-    * [Código font](files/codeclimate_com_github_FGA_GCES_rasa_tests_nlu_featurizers_test_featurizer_py_source.pdf)
-    * [Status](files/codeclimate_com_github_FGA_GCES_rasa_tests_nlu_featurizers_test_featurizer_py_status.pdf)
+    * [Resultado geral](/files/codeclimate_com_github_FGA_GCES_rasa_tests_nlu_featurizers_test_featurizer_py.pdf) 
+    * [Código font](/files/codeclimate_com_github_FGA_GCES_rasa_tests_nlu_featurizers_test_featurizer_py_source.pdf)
+    * [Status](/files/codeclimate_com_github_FGA_GCES_rasa_tests_nlu_featurizers_test_featurizer_py_status.pdf)
 * Extractor
     * [Resultado geral](files/codeclimate_com_github_FGA_GCES_rasa_rasa_nlu_extractors_extractor_py.pdf)
     * [Código fonte](files/codeclimate_com_github_FGA_GCES_rasa_rasa_nlu_extractors_extractor_py_source.pdf)
