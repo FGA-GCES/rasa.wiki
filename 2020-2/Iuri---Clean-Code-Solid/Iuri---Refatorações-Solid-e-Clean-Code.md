@@ -6,7 +6,7 @@ Para definição de quais códigos do Rasa seriam refatorados foi utilizado o [C
 
 ![Análise FGA-GCES/rasa](https://raw.githubusercontent.com/wiki/FGA-GCES/rasa/2020-2/images/CodeClimate-FGA-GCES-Rasa-Analysis.png)
 
-A partir dos mau cheiros detectados, foram selecionados dois arquivos: o ```rasa/tests/nlu/featurizers/test_featurizer_py``` e o ```rasa/nlu/extractors/extractor_py```. As análises desses arquivos podem ser acessados nos seguintes links:
+A partir dos mau cheiros detectados, foram selecionados dois arquivos: o ```rasa/tests/nlu/featurizers/test_featurizer_py``` e o ```rasa/nlu/extractors/extractor_py```. As análises desses arquivos podem ser baixados nos seguintes links:
 * Test Featurizer
     * [Resultado geral](https://raw.githubusercontent.com/wiki/FGA-GCES/rasa/2020-2/files/codeclimate_com_github_FGA_GCES_rasa_tests_nlu_featurizers_test_featurizer_py.pdf) 
     * [Código font](https://raw.githubusercontent.com/wiki/FGA-GCES/rasa/2020-2/files/codeclimate_com_github_FGA_GCES_rasa_tests_nlu_featurizers_test_featurizer_py_source.pdf)
@@ -24,7 +24,7 @@ Para garantia da efetividade das alterações foi feita uma análise do resultad
 
 ### Test Featurizer
 
-Após a refatoração a análise do _CodeClimate_ apresentou os seguintes resultados:
+Após a refatoração a análise do _CodeClimate_ apresentou os seguintes resultados (links para download):
 * [Issues](https://raw.githubusercontent.com/wiki/FGA-GCES/rasa/2020-2/files/codeclimate_com_github_FGA_GCES_rasa_compare_clean_code_and_solid_iuri_severo_issues)
 * [Ratings](https://raw.githubusercontent.com/wiki/FGA-GCES/rasa/2020-2/files/codeclimate_com_github_FGA_GCES_rasa_compare_clean_code_and_solid_iuri_severo_ratings)
 
