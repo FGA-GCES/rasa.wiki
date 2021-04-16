@@ -4,7 +4,7 @@
 
 Para definição de quais códigos do Rasa seriam refatorados foi utilizado o [CodeClimate](https://codeclimate.com/), ferramenta de análise de qualidade de código. A análise foi feita em cima do fork [FGA-GCES/rasa](https://github.com/FGA-GCES/rasa), que estava atualizado no momento que os dados foram levantados, e apresentou o seguinte resultado:
 
-![Análise FGA-GCES/rasa](https://raw.githubusercontent.com/wiki/FGA-GCES/rasa/2020-2/images/CodeClimate-FGA-GCES-Rasa-Analysis.png =75px)
+<img src="https://raw.githubusercontent.com/wiki/FGA-GCES/rasa/2020-2/images/CodeClimate-FGA-GCES-Rasa-Analysis.png" alt="Análise FGA-GCES/rasa" width=75%/>
 
 A partir dos mau cheiros detectados, foram selecionados dois arquivos: o ```rasa/tests/nlu/featurizers/test_featurizer_py``` e o ```rasa/nlu/extractors/extractor_py```. As análises desses arquivos podem ser baixados nos seguintes links:
 * Test Featurizer
