@@ -7,4 +7,6 @@
     - [Sprint 2 - Continuando os trabalhos](2020-2-Sprint-2---Continuando-os-trabalhos)
     - [Sprint 3 - Continuando os trabalhos](2020-2-Sprint-3---Continuando-os-trabalhos)
     - [Sprint 4 - Continuando os trabalhos](2020-2-Sprint-4---Continuando-os-trabalhos)
+    - [Sprint 5 - Clean Code e SOLID](2020-2-Sprint-5---Clean-Code-e-Solid)
+        - [Iuri - Refatorações SOLID e Clean Code](Iuri---Refatorações-Solid-e-Clean-Code)
 - [Modelos](Modelos)

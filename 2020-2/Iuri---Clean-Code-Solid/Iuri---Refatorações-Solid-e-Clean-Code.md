@@ -1,4 +1,4 @@
-# Refatorações com Solid e Clean Code
+# Refatorações Solid e Clean Code
 
 ## Metodologia
 
@@ -22,10 +22,18 @@ A principal refatoração realizada no _Test Featurizer_ será para redução da
 
 Para garantia da efetividade das alterações foi feita uma análise do resultado dos testes unitários dos arquivos refatorados. Essa análise pode ser vista nos arquivos [Testes test_featurizer.py](tests_test_featurizer.py) e [Testes extractor.py](tests_extractor.py).
 
-### Test Featurizer
-
 Após a refatoração a análise do _CodeClimate_ apresentou os seguintes resultados (links para download):
 * [Issues](https://raw.githubusercontent.com/wiki/FGA-GCES/rasa/2020-2/files/codeclimate_com_github_FGA_GCES_rasa_compare_clean_code_and_solid_iuri_severo_issues.pdf)
 * [Ratings](https://raw.githubusercontent.com/wiki/FGA-GCES/rasa/2020-2/files/codeclimate_com_github_FGA_GCES_rasa_compare_clean_code_and_solid_iuri_severo_ratings.pdf)
 
+### Test Featurizer
+
+Das cinco issues listadas apenas duas não foram resolvidas, o que aumentou o rating do documento de `B` para `A`.
+
 A duas issues que não foram resolvidas são referentes aos parâmetros passados para função ```test_calculate_cls_vector```. Não foi encontrada uma solução que removesse a duplicação de código e mantivesse a fácil leitura do código. Todas tentativas resultaram em um código menos legível e, devido a isso, foi decidido que não seriam feitas alterações nessa parte.
+
+### Extractor
+
+Das cinco issues listadas apenas uma não foi resolvida, o que aumentou o rating do documento de `B` para `A`.
+
+A issue não resolvida é referente a função ```convert_predictions_into_entities``` e se demonstrou muito complexa conforme analisada. Apesar de algumas alterações terem sido realizadas, elas não foram suficientes para diminuir sua complexidade cognitiva de 20 para 05.
