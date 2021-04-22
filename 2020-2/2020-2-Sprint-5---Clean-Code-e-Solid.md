@@ -34,7 +34,7 @@
 |  Atividade  |  Descrição |   
 |-------------|------------|
 | **Issue**           | - |   
-| **Pull Request**    | -  |   
+| **Pull Request**    | [#40](https://github.com/FGA-GCES/rasa/pull/40)  |   
 | **O que foi feito** | A aplicação do Clean Code e do Solid pode ser acessada na página [Iuri - Refatorações Solid e Clean Code](Iuri---Refatorações-Solid-e-Clean-Code) |   
 | **Problemas**       | - |  
 | **Solução**         | - |
