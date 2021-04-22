@@ -39,3 +39,10 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 |João Vitor e Rafael Teodosio	 | [#5917](https://github.com/RasaHQ/rasa/issues/5917) |  | Não | João Vitor: 0<br/>Rafael Teodosio: 0 | 0 |
 |João Vitor	 | [#7005](https://github.com/RasaHQ/rasa/issues/7005) | [#8358](https://github.com/RasaHQ/rasa/pull/8358) | Não | João Vitor: 2 | 0 |
 |João Pedro e Érico Bandeira	 | [#8288](https://github.com/RasaHQ/rasa/issues/8288) | [#8392](https://github.com/RasaHQ/rasa/pull/8392) | Não | João Pedro: 0<br/>Érico Bandeira: 0  | 1 |
+
+# Sprint 5
+Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```Sprint 5 - Clean Code e Solid```](2020-2-Sprint-5---Clean-Code-e-Solid).
+
+| Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados |
+|--|--|--|--|--|--|
+| Iuri Severo | [Clean Code e Solid](Iuri---Refatorações-Solid-e-Clean-Code) | - | - | Iuri Severo: 6 | - |
