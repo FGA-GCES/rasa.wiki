@@ -99,3 +99,13 @@
 | **O que foi feito** | A aplicação do Clean Code no arquivos da pasta `rasa/shared/core/events.py` |   
 | **Problemas**       | - |  
 | **Solução**         | - |
+
+### Érico Maximiano Bandeira
+
+|  Atividade  |  Descrição |   
+|-------------|------------|
+| **Issue**           | [#8521](https://github.com/RasaHQ/rasa/issues/8521)  |   
+| **Pull Request**    | [#8522](https://github.com/RasaHQ/rasa/pull/8522) |   
+| **O que foi feito** | A aplicação do Clean Code no arquivos da pasta `.../rasa/core/tracker_store.py`, `.../rasa/core/tracker_store.py` e `/rasa/core/channels/mattermost.py`|   
+| **Problemas**       | - |  
+| **Solução**         | - |
