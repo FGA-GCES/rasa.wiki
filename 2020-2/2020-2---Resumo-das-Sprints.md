@@ -46,3 +46,4 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados |
 |--|--|--|--|--|--|
 | Iuri Severo | [Clean Code e Solid](Iuri---Refatorações-Solid-e-Clean-Code) | - | - | Iuri Severo: 6 | - |
+| Joao Pedro Gomes | [#8527](https://github.com/RasaHQ/rasa/issues/8527) | [#8528] (https://github.com/RasaHQ/rasa/pull/8528) | Nao | Joao Pedro Gomes: 2 | - |
