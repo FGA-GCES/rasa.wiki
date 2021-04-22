@@ -45,7 +45,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados |
 |--|--|--|--|--|--|
-| Iuri Severo | [Clean Code e Solid](Iuri---Refatorações-Solid-e-Clean-Code) | - | - | Iuri Severo: 6 | - |
+| Iuri Severo | [Clean Code e Solid](Iuri---Refatorações-Solid-e-Clean-Code) | [#40](https://github.com/FGA-GCES/rasa/pull/40) | - | Iuri Severo: 6 | - |
 | Joao Pedro Gomes | [#8527](https://github.com/RasaHQ/rasa/issues/8527) | [#8528](https://github.com/RasaHQ/rasa/pull/8528) | Nao | Joao Pedro Gomes: 2 | - |
 | Guilherme Mendes Pereira | [#41](https://github.com/FGA-GCES/rasa/issues/41) e [Clean Code e Solid](https://github.com/FGA-GCES/rasa/wiki/Guilherme-Refatora%C3%A7%C3%B5es-Solid-e-Clean-Code) | [#42](https://github.com/FGA-GCES/rasa/pull/42) | Nao | Guilherme Mendes Pereira: 5 | - |
 | Rafael Santos Teodosio | [#8453](https://github.com/RasaHQ/rasa/issues/8453) e [#8520](https://github.com/RasaHQ/rasa/issues/8520) | [#8464](https://github.com/RasaHQ/rasa/pull/8464) e [#8523](https://github.com/RasaHQ/rasa/pull/8523)  | Sim, Não| Rafael Santos Teodosio: 5 | 1 |
