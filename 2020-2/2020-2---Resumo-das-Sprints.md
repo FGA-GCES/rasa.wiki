@@ -38,7 +38,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 | Guilherme Mendes | [#8229](https://github.com/RasaHQ/rasa/issues/8229) | [#8402](https://github.com/RasaHQ/rasa/pull/8402) | - | Guilherme Mendes: 3 | - |
 |João Vitor e Rafael Teodosio	 | [#5917](https://github.com/RasaHQ/rasa/issues/5917) |  | Não | João Vitor: 0<br/>Rafael Teodosio: 0 | 0 |
 |João Vitor	 | [#7005](https://github.com/RasaHQ/rasa/issues/7005) | [#8358](https://github.com/RasaHQ/rasa/pull/8358) | Não | João Vitor: 2 | 0 |
-|João Pedro e Érico Bandeira	 | [#8288](https://github.com/RasaHQ/rasa/issues/8288) | [#8392](https://github.com/RasaHQ/rasa/pull/8392) | Não | João Pedro: 0<br/>Érico Bandeira: 0  | 1 |
+|João Pedro e Érico Bandeira	 | [#8288](https://github.com/RasaHQ/rasa/issues/8288) | [#8392](https://github.com/RasaHQ/rasa/pull/8392) | Não | João Pedro: 1<br/>Érico Bandeira: 0  | 1 |
 
 # Sprint 5
 Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```Sprint 5 - Clean Code e Solid```](2020-2-Sprint-5---Clean-Code-e-Solid).
@@ -46,7 +46,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados |
 |--|--|--|--|--|--|
 | Iuri Severo | [Clean Code e Solid](Iuri---Refatorações-Solid-e-Clean-Code) | [#40](https://github.com/FGA-GCES/rasa/pull/40) | - | Iuri Severo: 6 | - |
-| Joao Pedro Gomes | [#8527](https://github.com/RasaHQ/rasa/issues/8527) | [#8528](https://github.com/RasaHQ/rasa/pull/8528) | Nao | Joao Pedro Gomes: 2 | - |
+| Joao Pedro Gomes | [#8527](https://github.com/RasaHQ/rasa/issues/8527) | [#8528](https://github.com/RasaHQ/rasa/pull/8528) | Nao | Joao Pedro Gomes: 3 | - |
 | Guilherme Mendes Pereira | [#41](https://github.com/FGA-GCES/rasa/issues/41) e [Clean Code e Solid](https://github.com/FGA-GCES/rasa/wiki/Guilherme-Refatora%C3%A7%C3%B5es-Solid-e-Clean-Code) | [#42](https://github.com/FGA-GCES/rasa/pull/42) | Nao | Guilherme Mendes Pereira: 5 | - |
 | Rafael Santos Teodosio | [#8453](https://github.com/RasaHQ/rasa/issues/8453) e [#8520](https://github.com/RasaHQ/rasa/issues/8520) | [#8464](https://github.com/RasaHQ/rasa/pull/8464) e [#8523](https://github.com/RasaHQ/rasa/pull/8523)  | Sim, Não| Rafael Santos Teodosio: 5 | 1 |
 | João Vitor de Moura | [#8461](https://github.com/RasaHQ/rasa/issues/8461) e [#8463](https://github.com/RasaHQ/rasa/issues/8463) | [#8504](https://github.com/RasaHQ/rasa/pull/8504) , [#8465](https://github.com/RasaHQ/rasa/pull/8465) e [#8530](https://github.com/RasaHQ/rasa/pull/8530)  |  Não| João Vitor de Moura: 8 | - |
