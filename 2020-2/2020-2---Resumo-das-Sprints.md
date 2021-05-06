@@ -3,7 +3,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| Guilherme Mendes, Iuri Severo e Marcelo Araújo | [#5956](https://github.com/RasaHQ/rasa/issues/5956) | [#8168](https://github.com/RasaHQ/rasa/pull/8168) | Não (sem retorno da equipe) | Guilherme Mendes: 1<br/>Iuri Severo: 0<br/>Marcelo Araújo: 1 | 1 |
+| Guilherme Mendes, Iuri Severo e Marcelo Araújo | [#5956](https://github.com/RasaHQ/rasa/issues/5956) | [#8168](https://github.com/RasaHQ/rasa/pull/8168) | Não. O rasa não faz atualização de versões antigas, apenas se for algo crítico. O PR foi fechado | Guilherme Mendes: 1<br/>Iuri Severo: 0<br/>Marcelo Araújo: 1 | 1 |
 | Érico Bandeira e João Pedro | [#5657](https://github.com/RasaHQ/rasa/issues/5657) | [#18](https://github.com/FGA-GCES/rasa/pull/18) | Não (sem retorno da equipe) | Érico Bandeira: 0<br/>João Pedro: 0 | 2 |
 | João Victor e Rafael Teodósio | [#7462](https://github.com/RasaHQ/rasa/issues/7462) | [#15](https://github.com/FGA-GCES/rasa/pull/15) | Não (sem retorno da equipe) | João Victor: 0<br/>Rafael Teodósio: 0 | 5 |
 
@@ -23,7 +23,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| Érico Bandeira e Iuri Severo | [#8211](https://github.com/RasaHQ/rasa/issues/8211) | [#8263](https://github.com/RasaHQ/rasa/pull/8263) | Não. Ainda não foi revisado | Érico Bandeira: 0<br/>Iuri Severo: 1 | 3 |
+| Érico Bandeira e Iuri Severo | [#8211](https://github.com/RasaHQ/rasa/issues/8211) | [#8263](https://github.com/RasaHQ/rasa/pull/8263) | Sim | Érico Bandeira: 0<br/>Iuri Severo: 3 | 3 |
 | Guilherme Mendes e Rafael Teodósio | [#7705](https://github.com/RasaHQ/rasa/issues/7705) |  | Não | Guilherme Mendes: 0<br/>Rafael Teodósio: 0 | 0 |
 | João Pedro, João Vitor e Marcelo Araújo	 | [#5786](https://github.com/RasaHQ/rasa/issues/5786) | [#8292](https://github.com/RasaHQ/rasa/pull/8292) | Não. Já foi aceito, apenas aguardando ser merjado | João Pedro: 0<br/>, João Vitor: 2<br/>Marcelo Araújo: 0 | 1 |
 |João Vitor e Rafael Teodosio	 | [#5917](https://github.com/RasaHQ/rasa/issues/5917) |  | Não | João Vitor: 0<br/>Rafael Teodosio: 0 | 0 |
@@ -34,7 +34,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
 | Iuri Severo | [#8146](https://github.com/RasaHQ/rasa/issues/8146) | - | - | Iuri Severo: 4 | - |
-| Iuri Severo | [#8144](https://github.com/RasaHQ/rasa/issues/8144) | [#8373](https://github.com/RasaHQ/rasa/pull/8373) | Não | Iuri Severo: 1 | - |
+| Iuri Severo | [#8144](https://github.com/RasaHQ/rasa/issues/8144) | [#8373](https://github.com/RasaHQ/rasa/pull/8373) | Não. O PR foi fechado, pois as alterações teriam grande impacto e não era algo desejado para uma release menor | Iuri Severo: 1 | - |
 | Guilherme Mendes | [#8229](https://github.com/RasaHQ/rasa/issues/8229) | [#8402](https://github.com/RasaHQ/rasa/pull/8402) | - | Guilherme Mendes: 3 | - |
 |João Vitor e Rafael Teodosio	 | [#5917](https://github.com/RasaHQ/rasa/issues/5917) |  | Não | João Vitor: 0<br/>Rafael Teodosio: 0 | 0 |
 |João Vitor	 | [#7005](https://github.com/RasaHQ/rasa/issues/7005) | [#8358](https://github.com/RasaHQ/rasa/pull/8358) | Não | João Vitor: 2 | 0 |
