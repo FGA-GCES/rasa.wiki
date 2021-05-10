@@ -51,3 +51,11 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 | Rafael Santos Teodosio | [#8453](https://github.com/RasaHQ/rasa/issues/8453) e [#8520](https://github.com/RasaHQ/rasa/issues/8520) | [#8464](https://github.com/RasaHQ/rasa/pull/8464) e [#8523](https://github.com/RasaHQ/rasa/pull/8523)  | Sim, Não| Rafael Santos Teodosio: 5 | 1 |
 | João Vitor de Moura | [#8461](https://github.com/RasaHQ/rasa/issues/8461) e [#8463](https://github.com/RasaHQ/rasa/issues/8463) | [#8504](https://github.com/RasaHQ/rasa/pull/8504) , [#8465](https://github.com/RasaHQ/rasa/pull/8465) e [#8530](https://github.com/RasaHQ/rasa/pull/8530)  |  Não| João Vitor de Moura: 8 | - |
 | Érico Maximiano Bandeira | [#8521](https://github.com/RasaHQ/rasa/issues/8521) | [#8522](https://github.com/RasaHQ/rasa/pull/8522)  |  Não| Érico Maximiano Bandeira: 7 | - |
+
+# Sprint 6
+Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```Sprint 6 ```](2020-2-Sprint-6).
+
+| Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados |
+|--|--|--|--|--|--|
+| Joao Pedro Gomes | [#8309](https://github.com/RasaHQ/rasa/issues/8309) | [#8575](https://github.com/RasaHQ/rasa/pull/8575) | Sim | Joao Pedro Gomes: 15 | - |
+| Joao Pedro Gomes | [#8463](https://github.com/RasaHQ/rasa/issues/8463) | [#8528](https://github.com/RasaHQ/rasa/pull/8528) | Sim | Joao Pedro Gomes: 5 | - |
