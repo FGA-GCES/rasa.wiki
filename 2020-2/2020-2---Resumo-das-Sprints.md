@@ -25,7 +25,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 |--|--|--|--|--|--|
 | Érico Bandeira e Iuri Severo | [#8211 - Eliminate the Task.all_tasks() warning in the CI Tests](https://github.com/RasaHQ/rasa/issues/8211) | [#8263](https://github.com/RasaHQ/rasa/pull/8263) | Sim | Érico Bandeira: 0<br/>Iuri Severo: 3 | 3 |
 | Guilherme Mendes e Rafael Teodósio | [#7705 - rasa init misinterprets project path if it contains aliases such as '~'](https://github.com/RasaHQ/rasa/issues/7705) |  | Não | Guilherme Mendes: 0<br/>Rafael Teodósio: 0 | 0 |
-| João Pedro, João Vitor e Marcelo Araújo	 | [#5786 - Max_history parameter should be carried over to the featurizer definition in TEDPolicy](https://github.com/RasaHQ/rasa/issues/5786) | [#8292](https://github.com/RasaHQ/rasa/pull/8292) | Não. Já foi aceito, apenas aguardando ser merjado | João Pedro: 0<br/>, João Vitor: 2<br/>Marcelo Araújo: 0 | 1 |
+| João Pedro, João Vitor e Marcelo Araújo	 | [#5786 - Max_history parameter should be carried over to the featurizer definition in TEDPolicy](https://github.com/RasaHQ/rasa/issues/5786) | [#8292](https://github.com/RasaHQ/rasa/pull/8292) | Sim. | João Pedro: 0<br/>, João Vitor: 2<br/>Marcelo Araújo: 0 | 1 |
 |João Vitor e Rafael Teodosio	 | [#5917 - rasa interactive asks for prediction too often](https://github.com/RasaHQ/rasa/issues/5917) |  | Não | João Vitor: 0<br/>Rafael Teodosio: 0 | 0 |
 
 # Sprint 4
@@ -37,7 +37,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 | Iuri Severo | [#8144 - Reduce the constrain_similarities warning in the CI Tests](https://github.com/RasaHQ/rasa/issues/8144) | [#8373](https://github.com/RasaHQ/rasa/pull/8373) | Não. O PR foi fechado, pois as alterações teriam grande impacto e não era algo desejado para uma release menor | Iuri Severo: 1 | - |
 | Guilherme Mendes | [#8229 - Persist ConveRT model in a local persistent cache](https://github.com/RasaHQ/rasa/issues/8229) | [#8402](https://github.com/RasaHQ/rasa/pull/8402) | - | Guilherme Mendes: 3 | - |
 |João Vitor e Rafael Teodosio	 | [#5917 - rasa interactive asks for prediction too often](https://github.com/RasaHQ/rasa/issues/5917) |  | Não | João Vitor: 0<br/>Rafael Teodosio: 0 | 0 |
-|João Vitor	 | [#7005 - Rasa interactive cannot write non-ascii character due to the encoing](https://github.com/RasaHQ/rasa/issues/7005) | [#8358](https://github.com/RasaHQ/rasa/pull/8358) | Não | João Vitor: 2 | 0 |
+|João Vitor	 | [#7005 - Rasa interactive cannot write non-ascii character due to the encoing](https://github.com/RasaHQ/rasa/issues/7005) | [#8358](https://github.com/RasaHQ/rasa/pull/8358) | Sim | João Vitor: 2 | 0 |
 |João Pedro e Érico Bandeira	 | [#8288 - Quotes (") character appear as &quot; in the docs](https://github.com/RasaHQ/rasa/issues/8288) | [#8392](https://github.com/RasaHQ/rasa/pull/8392) | Não | João Pedro: 1<br/>Érico Bandeira: 0  | 1 |
 
 # Sprint 5
@@ -49,7 +49,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 | Joao Pedro Gomes | [#8527 - Variables with a non expressive name and refactoring method.](https://github.com/RasaHQ/rasa/issues/8527) | [#8528](https://github.com/RasaHQ/rasa/pull/8528) | Nao | Joao Pedro Gomes: 3 | - |
 | Guilherme Mendes Pereira | [#8624 - Refactoring test methods](https://github.com/RasaHQ/rasa/pull/8624) | [#8624](https://github.com/RasaHQ/rasa/pull/8624) | Nao. Porém foram feitas alterações e aguardando ser mergeada. | Guilherme Mendes Pereira: 11 | - |
 | Rafael Santos Teodosio | [#8453 - Non expressive variable name on interactive.py](https://github.com/RasaHQ/rasa/issues/8453) e [#8520 - Non expressive variable name on .../shared/ files](https://github.com/RasaHQ/rasa/issues/8520) | [#8464](https://github.com/RasaHQ/rasa/pull/8464) e [#8523](https://github.com/RasaHQ/rasa/pull/8523)  | Sim, Não| Rafael Santos Teodosio: 5 | 1 |
-| João Vitor de Moura | [#8461 - Non expressive variable name on transformer.py](https://github.com/RasaHQ/rasa/issues/8461) e [#8463 - Non expressive variable name on domain.py](https://github.com/RasaHQ/rasa/issues/8463) | [#8504](https://github.com/RasaHQ/rasa/pull/8504) , [#8465](https://github.com/RasaHQ/rasa/pull/8465) e [#8530](https://github.com/RasaHQ/rasa/pull/8530)  |  Não| João Vitor de Moura: 8 | - |
+| João Vitor de Moura | [#8461 - Non expressive variable name on transformer.py](https://github.com/RasaHQ/rasa/issues/8461) e [#8463 - Non expressive variable name on domain.py](https://github.com/RasaHQ/rasa/issues/8463) | [#8504](https://github.com/RasaHQ/rasa/pull/8504) , [#8465](https://github.com/RasaHQ/rasa/pull/8465) e [#8530](https://github.com/RasaHQ/rasa/pull/8530)  |  Sim | João Vitor de Moura: 8 | - |
 | Érico Maximiano Bandeira | [#8521 - Rename non-expressive variables](https://github.com/RasaHQ/rasa/issues/8521) | [#8522](https://github.com/RasaHQ/rasa/pull/8522)  |  Não| Érico Maximiano Bandeira: 7 | - |
 
 # Sprint 6
