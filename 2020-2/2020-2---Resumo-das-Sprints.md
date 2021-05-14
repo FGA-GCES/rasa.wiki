@@ -47,7 +47,7 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 |--|--|--|--|--|--|
 | Iuri Severo | [Clean Code e Solid](Iuri---Refatorações-Solid-e-Clean-Code) | [#40](https://github.com/FGA-GCES/rasa/pull/40) | - | Iuri Severo: 6 | - |
 | Joao Pedro Gomes | [#8527](https://github.com/RasaHQ/rasa/issues/8527) | [#8528](https://github.com/RasaHQ/rasa/pull/8528) | Nao | Joao Pedro Gomes: 3 | - |
-| Guilherme Mendes Pereira | [#41](https://github.com/FGA-GCES/rasa/issues/41) e [Clean Code e Solid](https://github.com/FGA-GCES/rasa/wiki/Guilherme-Refatora%C3%A7%C3%B5es-Solid-e-Clean-Code) | [#41](https://github.com/RasaHQ/rasa/pull/8624) | Nao | Guilherme Mendes Pereira: 11 | - |
+| Guilherme Mendes Pereira | [#41](https://github.com/FGA-GCES/rasa/issues/41) e [Clean Code e Solid](https://github.com/FGA-GCES/rasa/wiki/Guilherme-Refatora%C3%A7%C3%B5es-Solid-e-Clean-Code) | [#8624](https://github.com/RasaHQ/rasa/pull/8624) | Nao | Guilherme Mendes Pereira: 11 | - |
 | Rafael Santos Teodosio | [#8453](https://github.com/RasaHQ/rasa/issues/8453) e [#8520](https://github.com/RasaHQ/rasa/issues/8520) | [#8464](https://github.com/RasaHQ/rasa/pull/8464) e [#8523](https://github.com/RasaHQ/rasa/pull/8523)  | Sim, Não| Rafael Santos Teodosio: 5 | 1 |
 | João Vitor de Moura | [#8461](https://github.com/RasaHQ/rasa/issues/8461) e [#8463](https://github.com/RasaHQ/rasa/issues/8463) | [#8504](https://github.com/RasaHQ/rasa/pull/8504) , [#8465](https://github.com/RasaHQ/rasa/pull/8465) e [#8530](https://github.com/RasaHQ/rasa/pull/8530)  |  Não| João Vitor de Moura: 8 | - |
 | Érico Maximiano Bandeira | [#8521](https://github.com/RasaHQ/rasa/issues/8521) | [#8522](https://github.com/RasaHQ/rasa/pull/8522)  |  Não| Érico Maximiano Bandeira: 7 | - |
