@@ -58,3 +58,9 @@ Mais detalhes sobre as issues dessa sprint podem ser encontrados na página [```
 |--|--|--|--|--|--|
 | Joao Pedro Gomes | [#8309 - ValueError: invalid literal for int() with base 10](https://github.com/RasaHQ/rasa/issues/8309) | [#8575](https://github.com/RasaHQ/rasa/pull/8575) | Sim | Joao Pedro Gomes: 15 | - |
 | Joao Pedro Gomes | [#8463 - Non expressive variable name on domain.py](https://github.com/RasaHQ/rasa/issues/8463) | [#8528](https://github.com/RasaHQ/rasa/pull/8528) | Sim | Joao Pedro Gomes: 5 | - |
+
+# Sprint 7
+
+| Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados |
+|--|--|--|--|--|--|
+| Iuri Severo | [#8490 - Enable flake8 code E501](https://github.com/RasaHQ/rasa/issues/8490) | [#8680](https://github.com/RasaHQ/rasa/pull/8680) | Não | Iuri Severo: 6 | 6 (Pareado com o reviewer) |
