@@ -1,5 +1,6 @@
 Wiki responsável pela documentação das sprints dos grupos da matéria [Gerência de Configuração e Evolução de Software](https://pt.wikiversity.org/wiki/Ger%C3%AAncia_de_Configura%C3%A7%C3%A3o_e_Evolu%C3%A7%C3%A3o_de_Software), da UnB/FGA.
 
+- [Semestre 2021/1](2021-1/resumo-2021-1.md)
 - [Semestre 2020/1](Resumo-2020-1)
 - [Semestre 2020/2](2020-2---Resumo-das-Sprints)
 
