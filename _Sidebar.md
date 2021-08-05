@@ -1,5 +1,5 @@
 - [Home](Home)
-- [**2021/1**](2021-1/resumo-2021-1)
+- [**2021/1**](resumo-2021-1)
 - [**2020/1**](Resumo-2020-1)
     - [Resumo das Sprints](Resumo-das-Sprints)
 - **2020/2**

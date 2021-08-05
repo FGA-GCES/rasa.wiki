@@ -10,10 +10,10 @@
 
 ## Nossas sprints
 
-- [Sprint 1](./sprints/2021-1-sprint-1)
+- [Sprint 1](2021-1-sprint-1)
 
 
 ## Possíveis issues
 
 
-Veja [aqui](./quadro-de-issues.md) as possíveis issues que poderemos contribuir.
+Veja [aqui](quadro-de-issues) as possíveis issues que poderemos contribuir.
