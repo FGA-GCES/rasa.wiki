@@ -1,6 +1,6 @@
 - [Home](Home)
 - [**2021/1**](Resumo-2021-1)
-    - [Resumo das Sprints](2021-1---Resumo-das-Sprints)
+    - [Resumo das Sprints](Resumo-das-Sprints)
 - [**2020/1**](Resumo-2020-1)
     - [Resumo das Sprints](Resumo-das-Sprints)
     - [Sprint 1 - Conhecendo o Projeto](Sprint-1---Conhecendo-o-projeto)
