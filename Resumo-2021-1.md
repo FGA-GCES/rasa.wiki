@@ -6,6 +6,7 @@
 - Erick Giffoni - 170141161 | [github.com/ErickGiffoni](https://github.com/ErickGiffoni)
 - João Pedro - 180033743 | [github.com/jps12](https://github.com/jps12)
 - Cauê Mateus - 140056068 | [github.com/caue96](https://github.com/caue96)
+- Julio Litwin - 160129443 | [github.com/juliolitwin](https://github.com/juliolitwin)
 - André Lucas - 15/0005563 | [github.com/andrelucasf](https://github.com/andrelucasf)
 
 
