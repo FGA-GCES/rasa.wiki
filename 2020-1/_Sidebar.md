@@ -1,5 +1,5 @@
 - [Home](Home)
-- [**2021/1**](Resumo-2021-1)
+- **2021/1**
     - [Resumo das Sprints](2021-1---Resumo-das-Sprints)
 - [**2020/1**](Resumo-2020-1)
     - [Resumo das Sprints](Resumo-das-Sprints)
@@ -10,6 +10,6 @@
     - [Sprint 5 - Clean Code e SOLID](Sprint-5---Clean-Code-e-SOLID)
     - [Henrique - Refatoração Domain](Henrique---Refatoração-Domain)
     - [Henrique - Refatoração-Validator](Henrique---Refatoração-Validator)
-- **2020/2**
+- [**2020/2**](Resumo-2020-2)
     - [Resumo das Sprints](2020-2---Resumo-das-Sprints)
 - [Modelos](Modelos)
