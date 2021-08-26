@@ -2,7 +2,7 @@ Wiki responsável pela documentação das sprints dos grupos da matéria [Gerên
 
 - [Semestre 2021/1](https://github.com/FGA-GCES/rasa/wiki/Resumo-2021-1)
 - [Semestre 2020/1](https://github.com/FGA-GCES/rasa/wiki/Resumo-2020-1)
-- [Semestre 2020/2](2020-2---Resumo-das-Sprints)
+- [Semestre 2020/2](https://github.com/FGA-GCES/rasa/wiki/Resumo-2020-2)
 
 # Modelos de documento para Sprint e projeto
 
