@@ -23,3 +23,4 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 3```
 | Erick Giffoni | [Rasa - 7250](https://github.com/RasaHQ/rasa/issues/7250) | [Rasa - 9543](https://github.com/RasaHQ/rasa/pull/9543) | Não (sem retorno da equipe) | Erick Giffoni:2 | 0 |
 | Erick Giffoni | [Rasa - 7956](https://github.com/RasaHQ/rasa/issues/7956) | [Rasa - 9296](https://github.com/RasaHQ/rasa/pull/9296) | Não (sem retorno da equipe) | Erick Giffoni:2 | 0 |
 | Erick Giffoni | [Rasa - 5657](https://github.com/RasaHQ/rasa/issues/5657) | [Rasa - 9567](https://github.com/RasaHQ/rasa/pull/9567) | Não (sem retorno da equipe) | Erick Giffoni:4 | 0 |
+| Julio Litwin | [Rasa - 9393](https://github.com/RasaHQ/rasa/issues/9393) | [Rasa - 9567](https://github.com/RasaHQ/rasa/pull/9597) | Não (sem retorno da equipe) | Julio Litwin:1 | 0 |
