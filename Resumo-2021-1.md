@@ -15,6 +15,7 @@
 - [Resumo das Sprints](2021-1---Resumo-das-Sprints)
 - [Sprint 1](2021-1-sprint-1)
 - [Sprint 2](2021-1-sprint-2)
+- [Sprint 3](2021-1-sprint-3)
 
 
 ## Possíveis issues
