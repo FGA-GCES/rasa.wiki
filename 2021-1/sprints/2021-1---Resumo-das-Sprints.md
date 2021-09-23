@@ -24,3 +24,14 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 3```
 | Erick Giffoni | [Rasa - 7956](https://github.com/RasaHQ/rasa/issues/7956) | [Rasa - 9296](https://github.com/RasaHQ/rasa/pull/9296) | Não (sem retorno da equipe) | Erick Giffoni:2 | 0 |
 | Erick Giffoni | [Rasa - 5657](https://github.com/RasaHQ/rasa/issues/5657) | [Rasa - 9567](https://github.com/RasaHQ/rasa/pull/9567) | Não (sem retorno da equipe) | Erick Giffoni:4 | 0 |
 | Julio Litwin | [Rasa - 9393](https://github.com/RasaHQ/rasa/issues/9393) | [Rasa - 9567](https://github.com/RasaHQ/rasa/pull/9597) | Não (sem retorno da equipe) | Julio Litwin:1 | 0 |
+
+# Sprint 4 
+Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 4```]((2021-1-sprint-3)).
+
+| Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+| Erick Giffoni | [Rasa - 7250](https://github.com/RasaHQ/rasa/issues/7250) | [Rasa - 9631](https://github.com/RasaHQ/rasa/pull/9631) | Não (aguardando retorno da equipe) | Erick Giffoni: 3 | 0 |
+| Erick Giffoni | [Rasa - 5657](https://github.com/RasaHQ/rasa/issues/5657) | [Rasa - 9692](https://github.com/RasaHQ/rasa/pull/9692) | Não (aguardando retorno da equipe) | Erick Giffoni: 8| 0 |
+| André Lucas | [Rasa - 17](https://github.com/RasaHQ/contributors/issues/17) | [Rasa - 70](https://github.com/RasaHQ/NLU-training-data/pull/70) | Falta o Júlio assinar o Contributor License Agreement (CLA) do Rasa | André Lucas: 1 | 0 |
+|Erick Giffoni, João Pedro e Cauê| [Rasa - 3153](https://github.com/RasaHQ/rasa/issues/3153) | Sem PR | Erick Giffoni:<br> João Pedro:<br> Cauê:|--|--|
+| André Lucas | [Rasa Financial Demo - 34](https://github.com/RasaHQ/financial-demo/issues/34) | Sem PR | Não | André Lucas: 0 | 0 |
