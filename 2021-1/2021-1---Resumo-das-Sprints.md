@@ -26,7 +26,7 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 3```
 | Julio Litwin | [Rasa - 9393](https://github.com/RasaHQ/rasa/issues/9393) | [Rasa - 9567](https://github.com/RasaHQ/rasa/pull/9597) | Não (sem retorno da equipe) | Julio Litwin:1 | 0 |
 
 # Sprint 4 
-Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 4```]((2021-1-sprint-3)).
+Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 4```]((2021-1-sprint-4)).
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
