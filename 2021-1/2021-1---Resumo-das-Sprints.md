@@ -1,5 +1,5 @@
 # Sprint 1
-Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```Sprint 1```]((2021-1-sprint-1)).
+Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```Sprint 1```](2021-1-sprint-1).
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
@@ -8,7 +8,7 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```
 
 
 # Sprint 2
-Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 2```]((2021-1-sprint-2)).
+Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 2```](2021-1-sprint-2).
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
@@ -16,7 +16,7 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 2```
 
 
 # Sprint 3
-Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 3```]((2021-1-sprint-3)).
+Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 3```](2021-1-sprint-3).
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
@@ -26,7 +26,7 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 3```
 | Julio Litwin | [Rasa - 9393](https://github.com/RasaHQ/rasa/issues/9393) | [Rasa - 9567](https://github.com/RasaHQ/rasa/pull/9597) | Não (sem retorno da equipe) | Julio Litwin:1 | 0 |
 
 # Sprint 4 
-Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 4```]((2021-1-sprint-4)).
+Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 4```](2021-1-sprint-4).
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
@@ -37,7 +37,7 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 4```
 | André Lucas | [Rasa Financial Demo - 34](https://github.com/RasaHQ/financial-demo/issues/34) | Sem PR | Não | André Lucas: 0 | 0 |
 
 # Sprint 5
-Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 4```]((2021-1-sprint-5)).
+Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 5```](2021-1-sprint-5).
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
