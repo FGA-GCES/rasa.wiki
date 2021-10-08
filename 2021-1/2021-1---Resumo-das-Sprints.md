@@ -40,4 +40,5 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 4```
 Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 5```](2021-1-sprint-5).
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
-| Julio Litwin | SOLID & Clean Code | -/- | Não | Julio Litwin:4 | 0 |
+|--|--|--|--|--|--|
+| Julio Litwin | SOLID & Clean Code | -/- | Não | Julio Litwin: 4 | 0 |
