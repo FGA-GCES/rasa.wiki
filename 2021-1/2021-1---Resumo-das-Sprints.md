@@ -4,7 +4,7 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
 | Erick Giffoni | [Rasa - 7956](https://github.com/RasaHQ/rasa/issues/7956) | [Rasa - 9296](https://github.com/RasaHQ/rasa/pull/9296) | Não (sem retorno da equipe) | Erick Giffoni: 2 | 0 |
-| Júlio | [Contributors - 17](https://github.com/RasaHQ/contributors/issues/17) | [Contributors - 70](https://github.com/RasaHQ/NLU-training-data/pull/70) | Falta o Júlio assinar o Contributor License Agreement (CLA) do Rasa | Júlio: 1 | 0 |
+| Julio Litwin| [Contributors - 17](https://github.com/RasaHQ/contributors/issues/17) | [Contributors - 70](https://github.com/RasaHQ/NLU-training-data/pull/70) | Falta o Júlio assinar o Contributor License Agreement (CLA) do Rasa | Júlio: 1 | 0 |
 
 
 # Sprint 2
@@ -40,4 +40,4 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 4```
 Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 5```](2021-1-sprint-5).
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
-|--|--|--|--|--|--|
+| Julio Litwin | SOLID & Clean Code | -/- | Não | Julio Litwin:4 | 0 |
