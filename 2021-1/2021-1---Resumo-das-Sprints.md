@@ -42,3 +42,5 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 5```
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
 | Julio Litwin | SOLID & Clean Code | -/- | Não | Julio Litwin: 4 | 0 |
+| Erick Giffoni | SOLID & Clean Code | [Rasa - 9692](https://github.com/RasaHQ/rasa/pull/9692) | Não | Erick Giffoni: 6 | 0 |
+|Erick Giffoni, João Pedro e Cauê| SOLID & Clean Code | [Rasa - 9708](https://github.com/RasaHQ/rasa/pull/9708) | Aguardando | Erick Giffoni: 0<br> João Pedro 0:<br> Cauê: 1 | 4 |
