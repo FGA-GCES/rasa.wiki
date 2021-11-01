@@ -21,6 +21,10 @@
 - [Sprint 6](2021-1-sprint-6)
 - [Sprint 7 - dívidas técnicas](2021-1-sprint-7)
 
+### Apresentação final
+
+Assista pelo Youtube :) https://youtu.be/gDcKRYQKJzA
+
 ## Possíveis issues
 
 Veja [aqui](https://github.com/orgs/RasaHQ/projects/23#card-59102615) as possíveis issues que poderemos contribuir.
