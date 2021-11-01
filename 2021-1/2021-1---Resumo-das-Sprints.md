@@ -13,6 +13,7 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 2```
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
 | André, Cauê Mateus e Erick Giffoni | [Contributors - 15](https://github.com/RasaHQ/contributors/issues/15) | [NLU Training Data - 72](https://github.com/RasaHQ/NLU-training-data/pull/72) | Não (sem retorno da equipe) | André: 1<br/>Cauê Mateus: 3<br/>Erick Giffoni:4 | 0 |
+| João Pedro e Julio| [Issue 7590](https://github.com/RasaHQ/rasa/issues/7590) |  | Não  | João: 1<br/>Julio: 1<br/> | 0 |
 
 
 # Sprint 3
