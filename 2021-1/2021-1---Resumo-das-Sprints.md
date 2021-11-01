@@ -46,6 +46,7 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 5```
 |Erick Giffoni, João Pedro e Cauê| SOLID & Clean Code | [Rasa - 9708](https://github.com/RasaHQ/rasa/pull/9708) | Aguardando | Erick Giffoni: 2<br> João Pedro 0:<br> Cauê: 1 | 4 |
 
 # Sprint 6
+Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 6```](2021-1-sprint-6).
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
@@ -53,6 +54,7 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 5```
 | João Pedro, André Lucas e Cauê |  |  |  |  |  |
 
 # Sprint 7
+Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 7```](2021-1-sprint-7).
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
