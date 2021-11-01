@@ -51,3 +51,9 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados [```Sprint 5```
 |--|--|--|--|--|--|
 | Julio Litwin e Erick Giffoni | [Rasa - 5845](https://github.com/RasaHQ/rasa/issues/5845) | Ainda não foi feito | - | Julio: 0<br>Erick: 0 | 0 |
 | João Pedro, André Lucas e Cauê |  |  |  |  |  |
+
+# Sprint 7
+
+| Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
+|--|--|--|--|--|--|
+| Erick Giffoni | [Rasa - 3153](https://github.com/RasaHQ/rasa/issues/3153) | [Rasa - 9708](https://github.com/RasaHQ/rasa/pull/9708) | Ainda não | 2 | 0 |
