@@ -5,6 +5,7 @@
 
 - Cauê Mateus - 140056068 | [github.com/caue96](https://github.com/caue96)
 - Emily Dias - 180015966 | [github.com/emysdias](https://github.com/emysdias)
+- Guilherme Marques Rosa - 160007739 | [github.com/guilhesme23](https://github.com/guilhesme23)
 - Itallo Gravina - 160125910 | [github.com/itallogravina](https://github.com/itallogravina)
 - Lude Ribeiro - 150137770 | [github.com/luderibeiro](https://github.com/luderibeiro)
 - Marcelo Araújo - 160035481 | [github.com/santosm46](https://github.com/santosm46) 
