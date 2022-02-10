@@ -16,4 +16,4 @@
 
 ## Nossas sprints
 
-- [Sprint 1](2021-1-sprint-1)
+- [Sprint 1](https://github.com/FGA-GCES/rasa/wiki/2021-2-sprint-1)
