@@ -12,5 +12,4 @@
 - Matheus Gabriel - 180106970 | [github.com/Matheus73](https://github.com/Matheus73)
 - Samuel Nogueira - 180130722 | [github.com/SamuelNoB](https://github.com/SamuelNoB)
 - Thiago Luiz - 1800028324 | [github.com/thiagomesUNB](https://github.com/thiagomesUNB)
-- Victor Samuel - 1800122385 | [github.com/victordsantoss](https://github.com/victordsantoss)
 - Washington Bispo  - 180029223 | [github.com/WashingtonBispo](https://github.com/WashingtonBispo)
