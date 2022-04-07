@@ -26,7 +26,7 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| [Emily Dias](https://github.com/emysdias), [Washington Bispo](https://github.com/WashingtonBispo) | [[Rasa - #10897](https://github.com/RasaHQ/rasa/issues/10897) | [Rasa - #10944](https://github.com/RasaHQ/rasa/pull/10944) | Sim |  |  |
+| [Emily Dias](https://github.com/emysdias), [Washington Bispo](https://github.com/WashingtonBispo) | [Rasa - #10897](https://github.com/RasaHQ/rasa/issues/10897) | [Rasa - #10944](https://github.com/RasaHQ/rasa/pull/10944) | Sim |  |  |
 
 # Sprint 5
 Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```Sprint 5```](2021-2-sprint-5).
