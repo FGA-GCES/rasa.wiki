@@ -19,14 +19,14 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| [Emily Dias](https://github.com/emysdias), [Washington Bispo](https://github.com/WashingtonBispo) | [Rasa - #10925](https://github.com/RasaHQ/rasa/issues/10925) | [Rasa - #10971](https://github.com/RasaHQ/rasa/pull/10971) | Não |  |  |
+| [Emily Dias](https://github.com/emysdias), [Washington Bispo](https://github.com/WashingtonBispo) | [Rasa - #10925](https://github.com/RasaHQ/rasa/issues/10925) | [Rasa - #10971](https://github.com/RasaHQ/rasa/pull/10971) | Não | nenhum | 2 |
 
 # Sprint 4
 Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```Sprint 4```](2021-2-sprint-4).
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| [Emily Dias](https://github.com/emysdias), [Washington Bispo](https://github.com/WashingtonBispo) | [Rasa - #10897](https://github.com/RasaHQ/rasa/issues/10897) | [Rasa - #10944](https://github.com/RasaHQ/rasa/pull/10944) | Sim | nenhum | 2 |
+| [Emily Dias](https://github.com/emysdias), [Washington Bispo](https://github.com/WashingtonBispo) | [Rasa - #10897](https://github.com/RasaHQ/rasa/issues/10897) | [Rasa - #10944](https://github.com/RasaHQ/rasa/pull/10944) | Sim | nenhum | 10 |
 
 # Sprint 5
 Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```Sprint 5```](2021-2-sprint-5).
