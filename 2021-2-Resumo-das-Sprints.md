@@ -3,5 +3,5 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-|  |  |  |  |  |  |
+| [Emily Dias](https://github.com/emysdias), [Washington Bispo](https://github.com/WashingtonBispo) | [Rasa - #10712](https://github.com/RasaHQ/rasa/issues/10712) | [Rasa - #10819](https://github.com/RasaHQ/rasa/pull/10819) | Não |  |  |
 | |  |  |  |  | |
