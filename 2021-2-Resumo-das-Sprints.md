@@ -11,8 +11,8 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| [Emily Dias](https://github.com/emysdias), [Washington Bispo](https://github.com/WashingtonBispo) | [Rasa - #10897](https://github.com/RasaHQ/rasa/issues/10897) | [Rasa - #10944](https://github.com/RasaHQ/rasa/pull/10944) | Não |  |  |
-| [Emily Dias](https://github.com/emysdias), [Washington Bispo](https://github.com/WashingtonBispo) | [Rasa - #10396](https://github.com/RasaHQ/rasa/issues/10396) | [Rasa - #10943](https://github.com/RasaHQ/rasa/pull/10943) | Não |  | |
+| [Emily Dias](https://github.com/emysdias), [Washington Bispo](https://github.com/WashingtonBispo) | [Rasa - #10897](https://github.com/RasaHQ/rasa/issues/10897) | [Rasa - #10944](https://github.com/RasaHQ/rasa/pull/10944) | Não | nenhum | 10|
+| [Emily Dias](https://github.com/emysdias), [Washington Bispo](https://github.com/WashingtonBispo) | [Rasa - #10396](https://github.com/RasaHQ/rasa/issues/10396) | [Rasa - #10943](https://github.com/RasaHQ/rasa/pull/10943) | Não | nenhum | 1 |
 
 # Sprint 3
 Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```Sprint 3```](2021-2-sprint-3).
