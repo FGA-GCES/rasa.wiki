@@ -33,4 +33,4 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-|  |  |  |  |  |  |
+| [Emily Dias](https://github.com/emysdias) | [Rasa - #11062](https://github.com/RasaHQ/rasa/issues/11062) | null | não | 3 | 0 |
