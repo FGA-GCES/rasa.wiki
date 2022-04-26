@@ -3,7 +3,6 @@
 
 ### O time desse semestre
 
-- Cauê Mateus - 140056068 | [github.com/caue96](https://github.com/caue96)
 - Emily Dias - 180015966 | [github.com/emysdias](https://github.com/emysdias)
 - Itallo Gravina - 160125910 | [github.com/itallogravina](https://github.com/itallogravina)
 - Matheus Gabriel - 180106970 | [github.com/Matheus73](https://github.com/Matheus73)
