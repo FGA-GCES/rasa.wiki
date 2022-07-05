@@ -14,3 +14,4 @@
 - Vitor Lamego - 190020903 | [github.com/vitorlamego](https://github.com/vitorlamego)
 
 ## Sprints
+- [Sprint 0](https://github.com/FGA-GCES/rasa/wiki/2022-1-Sprint-0)
