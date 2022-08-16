@@ -17,3 +17,4 @@
 - [Sprint 0](https://github.com/FGA-GCES/rasa/wiki/2022-1-Sprint-0)
 - [Sprint 1](https://github.com/FGA-GCES/rasa/wiki/2022-1-Sprint-1)
 - [Sprint 2](https://github.com/FGA-GCES/rasa/wiki/2022-1-Sprint-2)
+- [Sprint 3](https://github.com/FGA-GCES/rasa/wiki/2022-1-Sprint-3)
