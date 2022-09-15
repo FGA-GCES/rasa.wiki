@@ -4,6 +4,7 @@
 | :--------: | :----: | :-----------------------: | :---------------------------: |
 | 15/09/2022 |  0.1   | Criação do quadro resumo | [João Rossi](https://github.com/bielrossi15) |
 | 15/09/2022 |  0.2   | Adição ao quadro resumo | [João Coelho](https://github.com/JoaoP-Coelho) |
+| 15/09/2022 |  0.3   | Adição ao quadro resumo | [Vitor Lamego](https://github.com/VitorLamego) |
 
 
 # Quadro Resumo
@@ -12,3 +13,4 @@
 | ------- | ---------- | ---------- | ---------- | ---------- |
 | João Rossi | 3 | 3 | 2 | - |
 | João Coelho | 6 | 4 | 2 | 2 |
+| Vitor Lamego | 10 | 5 | 2 | - |
