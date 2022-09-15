@@ -13,7 +13,7 @@
 
 | Membro |   Commits individuais   |   Commits em dupla   |     Número de PRs abertos    |     Número de PRs aceitos    |
 | ------- | ---------- | ---------- | ---------- | ---------- |
-| João Rossi | 3 | 3 | 2 | - |
+| João Rossi | 4 | 3 | 2 | - |
 | João Coelho | 6 | 4 | 2 | 2 |
 | Vitor Lamego | 6 | 9 | 2 | - |
 | Álvaro Gouvea| 0 | 9 | 2 | - |
