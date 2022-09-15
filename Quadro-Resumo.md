@@ -16,7 +16,7 @@
 | João Rossi | 3 | 3 | 2 | - |
 | João Coelho | 6 | 4 | 2 | 2 |
 | Vitor Lamego | 6 | 9 | 2 | - |
-| Vitor Lamego | 0 | 9 | 2 | - |
+| Álvaro Gouvea| 0 | 9 | 2 | - |
 | Thiago Paiva | 10 | 4 | 4 | 4 |
 | Matheus Fonseca* | 0 | 3 | 1 | - |
 
