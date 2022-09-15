@@ -6,6 +6,7 @@
 | 15/09/2022 |  0.2   | Adição ao quadro resumo | [João Coelho](https://github.com/JoaoP-Coelho) |
 | 15/09/2022 |  0.3   | Adição ao quadro resumo | [Vitor Lamego](https://github.com/VitorLamego) |
 | 15/09/2022 |  0.4   | Adição ao quadro resumo | [Matheus Fonseca](https://github.com/gatotabaco) |
+| 15/09/2022 |  0.5   | Adição ao quadro resumo | [Álvaro Gouvea](https://github.com/AlGouvea) |
 
 
 # Quadro Resumo
@@ -15,6 +16,7 @@
 | João Rossi | 3 | 3 | 2 | - |
 | João Coelho | 6 | 4 | 2 | 2 |
 | Vitor Lamego | 6 | 9 | 2 | - |
+| Vitor Lamego | 0 | 9 | 2 | - |
 | Thiago Paiva | 10 | 4 | 4 | 4 |
 | Matheus Fonseca* | 0 | 3 | 1 | - |
 
