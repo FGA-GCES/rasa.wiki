@@ -20,4 +20,4 @@
 - [Sprint 3](https://github.com/FGA-GCES/rasa/wiki/2022-1-Sprint-3)
 
 ## Quadro Resumo
-- [Entrega final](https://github.com/FGA-GCES/rasa/wiki/Quadro-Resumo)
+- [Entrega final](https://github.com/FGA-GCES/rasa/wiki/2022-1-Quadro-Resumo)
