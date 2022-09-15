@@ -5,6 +5,7 @@
 | 15/09/2022 |  0.1   | Criação do quadro resumo | [João Rossi](https://github.com/bielrossi15) |
 | 15/09/2022 |  0.2   | Adição ao quadro resumo | [João Coelho](https://github.com/JoaoP-Coelho) |
 | 15/09/2022 |  0.3   | Adição ao quadro resumo | [Vitor Lamego](https://github.com/VitorLamego) |
+| 15/09/2022 |  0.4   | Adição ao quadro resumo | [Matheus Fonseca](https://github.com/gatotabaco) |
 
 
 # Quadro Resumo
