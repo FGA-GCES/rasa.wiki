@@ -10,5 +10,5 @@
 
 | Membro |   Commits individuais   |   Commits em dupla   |     Número de PRs abertos    |     Número de PRs aceitos    |
 | ------- | ---------- | ---------- | ---------- | ---------- |
-| João Rossi | 6 | - | 2 | - |
+| João Rossi | 3 | 3 | 2 | - |
 | João Coelho | 6 | 4 | 2 | 2 |
