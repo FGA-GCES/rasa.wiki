@@ -2,7 +2,7 @@
 
 |    Data    | Versão |         Descrição         |           Autor(es)           |
 | :--------: | :----: | :-----------------------: | :---------------------------: |
-| 04/07/2022 |  0.1   | Criação do quadro resumo | [Álvaro Gouvea](https://github.com/AlGouvea) |
+| 15/09/2022 |  0.1   | Criação do quadro resumo | [João Rossi](https://github.com/bielrossi15) |
 
 
 # Quadro Resumo
