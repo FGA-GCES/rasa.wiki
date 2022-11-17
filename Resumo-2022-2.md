@@ -1,0 +1,15 @@
+# GCES, 2022/2 -- Rasa
+
+
+### O time desse semestre
+
+- Ítalo Vinícius P. Guimarães - 180102656 | [github.com/italovinicius18](https://github.com/italovinicius18)
+
+## Sprints
+- [Sprint 0](https://github.com/FGA-GCES/rasa/wiki/2022-2-Sprint-0)
+- [Sprint 1](https://github.com/FGA-GCES/rasa/wiki/2022-2-Sprint-1)
+- [Sprint 2](https://github.com/FGA-GCES/rasa/wiki/2022-2-Sprint-2)
+- [Sprint 3](https://github.com/FGA-GCES/rasa/wiki/2022-2-Sprint-3)
+
+## Quadro Resumo
+- [Entrega final](https://github.com/FGA-GCES/rasa/wiki/2022-2-Quadro-Resumo)
