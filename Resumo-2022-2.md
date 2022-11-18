@@ -4,6 +4,7 @@
 ### O time desse semestre
 
 - Ítalo Vinícius P. Guimarães - 180102656 | [github.com/italovinicius18](https://github.com/italovinicius18)
+- Álvaro Leles Guimarães - 180096991 | [github.com/AlvaroLeles](https://github.com/AlvaroLeles)
 
 ## Sprints
 - [Sprint 0](https://github.com/FGA-GCES/rasa/wiki/2022-2-Sprint-0)
