@@ -5,6 +5,7 @@
 
 - Ítalo Vinícius P. Guimarães - 180102656 | [github.com/italovinicius18](https://github.com/italovinicius18)
 - Álvaro Leles Guimarães - 180096991 | [github.com/AlvaroLeles](https://github.com/AlvaroLeles)
+- Ian Fillipe Pontes Ferreira - 180102087 | [github.com/IanFPFerreira](https://github.com/IanFPFerreira)
 - Vitor Diniz Pagani Vieira Ribeiro - 180132385 | [github.com/vitordiniz25](https://github.com/vitordiniz25)
 - Pedro Lucas Cassiano Martins - 190036567 | [github.com/PedroLucasCM](https://github.com/PedroLucasCM)
 
