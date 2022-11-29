@@ -9,6 +9,7 @@
 - Ian Fillipe Pontes Ferreira - 180102087 | [github.com/IanFPFerreira](https://github.com/IanFPFerreira)
 - Vitor Diniz Pagani Vieira Ribeiro - 180132385 | [github.com/vitordiniz25](https://github.com/vitordiniz25)
 - Pedro Lucas Cassiano Martins - 190036567 | [github.com/PedroLucasCM](https://github.com/PedroLucasCM)
+- Guilherme de Morais Richter - 180101617 | [github.com/guilhermemoraisr](https://github.com/guilhermemoraisr)
 
 ## Sprints
 - [Sprint 0](https://github.com/FGA-GCES/rasa/wiki/2022-2-Sprint-0)
