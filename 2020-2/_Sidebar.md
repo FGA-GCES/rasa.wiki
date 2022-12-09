@@ -1,4 +1,6 @@
 - [Home](Home)
+- [**2022/1**](Resumo-2022-2)
+    - [Resumo das Sprints](Resumo-2022-2)
 - [**2022/1**](Resumo-2022-1)
     - [Resumo das Sprints](Resumo-2022-1)
 - [**2021/1**](Resumo-2021-1)
