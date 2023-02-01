@@ -16,6 +16,7 @@
 - [Sprint 1](https://github.com/FGA-GCES/rasa/wiki/2022-2-Sprint-1)
 - [Sprint 2](https://github.com/FGA-GCES/rasa/wiki/2022-2-Sprint-2)
 - [Sprint 3](https://github.com/FGA-GCES/rasa/wiki/2022-2-Sprint-3)
+- [Sprint 4](https://github.com/FGA-GCES/rasa/wiki/Sprint-4)
 - [Resumo das Sprints](https://github.com/FGA-GCES/rasa/wiki/2022-2-Resumo-das-Sprints)
 
 ## Quadro Resumo
